@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-01T04:21:06.337Z",
+  "lastUpdated": "2026-12-02T12:06:44.253Z",
   "totalRecords": 115,
-  "newThisScan": 2,
+  "newThisScan": 8,
   "splits": [
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
@@ -11,7 +11,7 @@
       "ratio": "3-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -510,17 +510,6 @@
       "source": "polygon"
     },
     {
-      "id": "E9867aef7ef1d2167e91a8937456090cccf7e13858fe0ca2c9c118c64c752fc87",
-      "company": "Innoviz Technologies Ltd.",
-      "ticker": "INVZ",
-      "exDate": "2026-12-07",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
       "id": "E58f5ca246b585e86b1c048d5260620f3de6aec3063d0939f81737e61578b34fe",
       "company": "Foresight Autonomous Holdings Ltd.",
       "ticker": "FRSX",
@@ -598,6 +587,17 @@
       "source": "polygon"
     },
     {
+      "id": "E9867aef7ef1d2167e91a8937456090cccf7e13858fe0ca2c9c118c64c752fc87",
+      "company": "Innoviz Technologies Ltd.",
+      "ticker": "INVZ",
+      "exDate": "2026-12-04",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
       "id": "E3bf3cdf6ddc8ed5aa4ce8626420252bbfed85b3aa3e08c4910adbcd2cae41437",
       "company": "Leverage Shares 2X Long CIFR Daily ETF",
       "ticker": "CIFG",
@@ -609,6 +609,17 @@
       "source": "polygon"
     },
     {
+      "id": "E3a01cb8f2cf139857a6abdecc73e9f03dc29c6cd7b2f3d6618eb1f2ed815915f",
+      "company": "CCH Holdings Ltd",
+      "ticker": "CCHH",
+      "exDate": "2026-12-04",
+      "ratio": "1-for-3",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Eb4db6790977d9a55262ee9039f3b81f9a12efade84538be88a14171c9a05e752",
       "company": "Canaan Inc.",
       "ticker": "CAN",
@@ -617,6 +628,50 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E5afde66357fff76db349799ca683d8bf1e68082afe2bae0be418a68375c0398d",
+      "company": "Lyons Bancorp Inc.",
+      "ticker": "LYBC",
+      "exDate": "2026-12-03",
+      "ratio": "2-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E6c7f54040ddbf8778504d72b1f1624d0f1b77f6a55ee96a392efd80ee1131d6d",
+      "company": "Fitness Champs Holdings Limited",
+      "ticker": "FCHL",
+      "exDate": "2026-12-03",
+      "ratio": "1-for-200",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ec84d0863d3eb882901f92c079af75f492dbd3dcebe4bc17be25f82ac8f06b9ed",
+      "company": "Chanson International Holding",
+      "ticker": "CHSN",
+      "exDate": "2026-12-03",
+      "ratio": "1-for-100",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ec4929e6547b8034cc691cfef7bf55cbce523664b671654089e7745d280985caf",
+      "company": "Xplore Resources Corp.",
+      "ticker": "XPRCF",
+      "exDate": "2026-12-02",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -642,6 +697,17 @@
       "source": "polygon"
     },
     {
+      "id": "E43dde83b0af94d8138fc8ccc544278f0ffd00f7fa17679a25cdd9c3a928e8f27",
+      "company": "Eureka Metals Corp.",
+      "ticker": "UREKF",
+      "exDate": "2026-12-02",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Eb0e296bddf56790315104f2c42223203f9fcc83982c1c4a3354279c9783913df",
       "company": "Tradr 2X Long TTMI Daily ETF",
       "ticker": "TTMX",
@@ -664,11 +730,22 @@
       "source": "polygon"
     },
     {
+      "id": "E9aab5ac8aa28ddf587aa9759d4144d0ff1a416dcf9f3e757607fb7de060cddad",
+      "company": "The Growhub Limited",
+      "ticker": "TGHL",
+      "exDate": "2026-12-02",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E23cce103263bcd6fb9176ffdd64bea75b028610d127b1602b06427386f683c3a",
       "company": "60 Degrees Pharmaceuticals, Inc.",
       "ticker": "SXTP",
       "exDate": "2026-12-02",
-      "ratio": "1-for-20",
+      "ratio": "1-for-7",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
@@ -705,6 +782,17 @@
       "type": "reverse",
       "isETF": true,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E70b11fae58784b5c1055061cc423c219d2e4e55ea4ad1f583945ab4f00df377f",
+      "company": "Skycap Investment Holdings Inc.",
+      "ticker": "LIMFF",
+      "exDate": "2026-12-02",
+      "ratio": "1-for-105",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -1111,7 +1199,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -1127,7 +1215,7 @@
     },
     {
       "id": "E003cf8f185457109d185c91abf4fe6d31e83d579bd531e4ac3cfa0a97a730c72",
-      "company": "Passage Bio, Inc.",
+      "company": "Passage Bio Inc",
       "ticker": "PASG",
       "exDate": "2026-11-25",
       "ratio": "1-for-6",
@@ -1149,7 +1237,7 @@
     },
     {
       "id": "E77da3850bbdbfa1389791a55d4e9afbf8a5e83c1201edecef4527970bac8310e",
-      "company": "Dante Metals Corp.",
+      "company": "Clean Air Metals Inc",
       "ticker": "CLRMF",
       "exDate": "2026-11-25",
       "ratio": "1-for-10",
@@ -1160,7 +1248,7 @@
     },
     {
       "id": "E3ddad5f75e430bda4b376194ef73db3d0d0695305d846fcef51947738ff2042d",
-      "company": "Amaze Holdings Inc.",
+      "company": "AMZE",
       "ticker": "AMZE",
       "exDate": "2026-11-25",
       "ratio": "1-for-100",
@@ -1171,98 +1259,10 @@
     },
     {
       "id": "Eb31c26f77b2e8c16ba026a16b50c9f1f806360a891c8072180a4ad38ceeb35a3",
-      "company": "Atomos Limited",
+      "company": "Atomos Ltd",
       "ticker": "AMOSF",
       "exDate": "2026-11-25",
       "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eff6860d7f17d2ff8303e568956dba4971330a91fdb8b5c37f5193513e204398c",
-      "company": "Robin Energy Ltd.",
-      "ticker": "RBNE",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-75",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9ecbcf072ea89db3f84f873191cb3e4e53d2adac53a4fd44a4711e1591542a29",
-      "company": "Jaguar Health, Inc.",
-      "ticker": "JAGX",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6761edf4cf4932bbcad4582d9626a7be671cef9b5ed0dab0b7069659ad8d920e",
-      "company": "iSpecimen Inc.",
-      "ticker": "ISPC",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ea7eacb78c96076fe479251860b2d5001bf6d4d33a18f019a641b1b9d4da40c40",
-      "company": "Granite Real Estate Investment Trust",
-      "ticker": "GRTUF",
-      "exDate": "2026-11-24",
-      "ratio": "3-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef2c83d37b9a9c012a828e77370deb5cd21cc87a85229995df2e4a865787bdbd9",
-      "company": "Guardforce AI Co., Limited",
-      "ticker": "GFAI",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-40",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E76b07782223b64c8581a59dbd5b0c6bf4d861ea7541633e989a6cb0192fc3015",
-      "company": "Co-Diagnostics, Inc.",
-      "ticker": "CODX",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eff06b46ee10b4eabd0805451bed6d79e54a4d3180b6e1c1cd4403324cdef5af6",
-      "company": "CCSC Technology International Holdings Limited",
-      "ticker": "CCTG",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ead59a769a1f70a7d60a850c208d3dbb37ce5e593a313400f965e99e2c1353917",
-      "company": "Andromeda Metals Ltd",
-      "ticker": "ANDMF",
-      "exDate": "2026-11-24",
-      "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
