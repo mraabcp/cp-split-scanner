@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-03T16:11:49.817Z",
-  "totalRecords": 116,
-  "newThisScan": 7,
+  "lastUpdated": "2026-12-04T21:45:50.570Z",
+  "totalRecords": 125,
+  "newThisScan": 10,
   "splits": [
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
@@ -34,6 +34,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E216a7f9105a02280ada9025e7bc634da4c2a804c37b8d286107fe808cf5a9fc5",
+      "company": "abrdn Physical Precious Metals Basket Shares ETF",
+      "ticker": "GLTR",
+      "exDate": "2026-12-21",
+      "ratio": "10-for-1",
+      "type": "forward",
+      "isETF": true,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -209,7 +220,7 @@
       "ratio": "1-for-6",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -488,6 +499,28 @@
       "source": "polygon"
     },
     {
+      "id": "E0f654205cde553983a3ecb05e2e90480d7cafe85e488f19004f3e217af023ed6",
+      "company": "Aprea Therapeutics, Inc.",
+      "ticker": "APRE",
+      "exDate": "2026-12-08",
+      "ratio": "1-for-8",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E3cba0b5ffef58076c04cfd6c7cc0f111bb1d92b6d48f04da1f9b1965fb5826dc",
+      "company": "J-Star Holding Co., Ltd.",
+      "ticker": "YMAT",
+      "exDate": "2026-12-07",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ebd6b2e0e6d8e3240ca354c9767ee3463210f1092110b9827831acbd0316f9a15",
       "company": "VisionWave Holdings, Inc.",
       "ticker": "VWAV",
@@ -495,7 +528,7 @@
       "ratio": "1-for-200",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -506,7 +539,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -532,6 +565,17 @@
       "source": "polygon"
     },
     {
+      "id": "Eaf9762af815febac994e45b1f7fa944cca45b6f0b5db8762f1427e1ffb4227cd",
+      "company": "OpenWorld, Inc.",
+      "ticker": "OPNW",
+      "exDate": "2026-12-07",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ec40971465323dd648f3c9764ffca4714bddd88598e48ae007c126b17a0c78494",
       "company": "Standard BioTools Inc.",
       "ticker": "LAB",
@@ -540,6 +584,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E4867fd16e88a46c9c51cdef3eae4fc5ab3893bbd6221f142c366e9716c71507c",
+      "company": "James Bay Resources Limited",
+      "ticker": "JMBRF",
+      "exDate": "2026-12-07",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -554,6 +609,17 @@
       "source": "polygon"
     },
     {
+      "id": "E987dc00dc1367de0474b96bf1efc8de84daf14360648576b7610d3fcb1396c24",
+      "company": "Concorde International Group Ltd.",
+      "ticker": "CIGL",
+      "exDate": "2026-12-07",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E339d206ca20a08cd7d4a7820cd9c9b2cbd0ba88af499d7cfa3eeec8f09d1429e",
       "company": "Abrdn Income Credit Strategies Fund",
       "ticker": "ACP",
@@ -562,6 +628,28 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E6b952b1cebe8f274d22b833a9c3d43ebb142a57db601589373ef4aebb065380c",
+      "company": "Abits Group Inc.",
+      "ticker": "ABTS",
+      "exDate": "2026-12-07",
+      "ratio": "1-for-22",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E447855d37c83bbf4f3b4e99477a7ec1d36ce4eb52eb7fd29756f5d9ac242bde2",
+      "company": "Vitasora Health Limited",
+      "ticker": "VHLUF",
+      "exDate": "2026-12-04",
+      "ratio": "1-for-50",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -616,7 +704,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -654,7 +742,7 @@
     },
     {
       "id": "E3a01cb8f2cf139857a6abdecc73e9f03dc29c6cd7b2f3d6618eb1f2ed815915f",
-      "company": "CCH Holdings Ltd",
+      "company": "Foodverse Holding Limited",
       "ticker": "CCHH",
       "exDate": "2026-12-04",
       "ratio": "1-for-3",
@@ -675,6 +763,17 @@
       "source": "polygon"
     },
     {
+      "id": "E6b1935a6d79abd97afbef35bd78cba0e4bf2664d9fff6ad34ede363b84ef5277",
+      "company": "Atomic Minerals Corporation",
+      "ticker": "ATMMF",
+      "exDate": "2026-12-04",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ed6b0ae1638092a866eeeb3e338429ac895b816d24ff9698e72caef40b7c3bb9e",
       "company": "LibertyStream Infrastructure Partners Inc.",
       "ticker": "VLTLF",
@@ -682,7 +781,7 @@
       "ratio": "1-for-25",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -693,7 +792,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -715,7 +814,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -808,7 +907,7 @@
     },
     {
       "id": "E9aab5ac8aa28ddf587aa9759d4144d0ff1a416dcf9f3e757607fb7de060cddad",
-      "company": "The Growhub Limited",
+      "company": "The GrowHub Limited Class A Ordinary Shares",
       "ticker": "TGHL",
       "exDate": "2026-12-02",
       "ratio": "1-for-10",
@@ -823,17 +922,6 @@
       "ticker": "SXTP",
       "exDate": "2026-12-02",
       "ratio": "1-for-7",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E583297ffe27489cff3ab92b7f78bf90d48165d37d62b1ec31f19601e95468e5a",
-      "company": "SaverOne 2014 Ltd.",
-      "ticker": "SVRE",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-3",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
@@ -991,6 +1079,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E7033a0d8b75a578ad7fcf52bbb895efea9ff12b2d6e8de92f93a0991c34cddf5",
+      "company": "Glenmede Global Secured Options Adv",
+      "ticker": "NOVIX",
+      "exDate": "2026-12-01",
+      "ratio": "1-for-4",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
