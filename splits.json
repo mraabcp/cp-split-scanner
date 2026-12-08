@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-04T21:45:50.570Z",
-  "totalRecords": 125,
-  "newThisScan": 10,
+  "lastUpdated": "2026-12-08T03:16:50.621Z",
+  "totalRecords": 105,
+  "newThisScan": 4,
   "splits": [
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
@@ -44,6 +44,17 @@
       "ratio": "10-for-1",
       "type": "forward",
       "isETF": true,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ea23f13d22428357c3cd99ad36d7c2fff18da011d8710dd503bbcd0de5742aa72",
+      "company": "Boundless Bio, Inc.",
+      "ticker": "BOLD",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": false,
       "isNew": true,
       "source": "polygon"
     },
@@ -56,6 +67,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E5a5de7bf2256d3ba9f80ddb860f9e0f7e73845118459738aeebfa0114364b9f3",
+      "company": "PGIM Jennison Health Sciences C",
+      "ticker": "PHLCX",
+      "exDate": "2026-12-16",
+      "ratio": "1-for-4",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -169,6 +191,17 @@
       "source": "polygon"
     },
     {
+      "id": "E2b9e29d42f0792081cbc735867f85e3d13ea9e17de1461fbaf0f3fe73d69ba45",
+      "company": "IGC Pharma, Inc.",
+      "ticker": "IGC",
+      "exDate": "2026-12-15",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E33ab0f65ed560846aa992a69e339375d021c75466d6d76ee95963dea436e4cc8",
       "company": "Tradr 2X Long COHR Daily ETF",
       "ticker": "COHX",
@@ -243,6 +276,17 @@
       "type": "reverse",
       "isETF": true,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Efe4ae47d24d528994937fb913e6083cb2aa69f45ea0ab2fb2118dc10ebc0cf79",
+      "company": "ParaZero Technologies Ltd.",
+      "ticker": "PRZO",
+      "exDate": "2026-12-09",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -506,7 +550,7 @@
       "ratio": "1-for-8",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -517,7 +561,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -572,7 +616,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -594,7 +638,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -616,7 +660,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -638,7 +682,7 @@
       "ratio": "1-for-22",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -649,7 +693,7 @@
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -770,7 +814,7 @@
       "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -907,7 +951,7 @@
     },
     {
       "id": "E9aab5ac8aa28ddf587aa9759d4144d0ff1a416dcf9f3e757607fb7de060cddad",
-      "company": "The GrowHub Limited Class A Ordinary Shares",
+      "company": "The Growhub Limited",
       "ticker": "TGHL",
       "exDate": "2026-12-02",
       "ratio": "1-for-10",
@@ -1089,7 +1133,7 @@
       "ratio": "1-for-4",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -1109,270 +1153,6 @@
       "ticker": "CRIS",
       "exDate": "2026-12-01",
       "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E25b4dec0b3a196c1cdc20be6be1d08fc6c161d6c77ff9cbfcb52eeeee1f43f4a",
-      "company": "Wheeler Real Estate Investment Trust, Inc.",
-      "ticker": "WHLR",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef23f5073ff1086ee6629962861d038504b917292cb3ea4e2da74eaa3e7c1bd7b",
-      "company": "Valion Bio, Inc.",
-      "ticker": "VBIO",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9c7ec3fb9374f900c41fe5b767a2f48792a1b244e1a106e047fabc8ad67b0d81",
-      "company": "PowerBank Corporation",
-      "ticker": "PBK",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ec8bef9fd430f038e31568e2fb85159dee89aebd452077ac4f4acdf3f5bfb6373",
-      "company": "NewGenIvf Group Limited",
-      "ticker": "NIVF",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-100",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E77e4339f763877237d9d54cc2e57eb97ed4519638f36365aaa99c3e4c828edf6",
-      "company": "Mingteng International Corporation Inc.",
-      "ticker": "MTEN",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E398fbd7c8b5cb721544541fd0cacce8b24623b51ffa2c355d4f392f6226f8331",
-      "company": "Standard BioTools Inc.",
-      "ticker": "LAB",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-35",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7c7171259b99630fd4ecf6a945115ee7ce873f9fffd64066223f7b53d027912c",
-      "company": "Grupo México, S.A.B. de C.V.",
-      "ticker": "GPMXY",
-      "exDate": "2026-11-30",
-      "ratio": "195-for-194",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9e91c33bbabf8f0c3c5fc2897449c001d30d01679257de2732d24f18f4e6c31e",
-      "company": "Golden Heaven Group Holdings Ltd.",
-      "ticker": "GDHG",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-80",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5eb605d0ce366c18be82de96d06ecce0a273e40e13d5717ae6508ab747076020",
-      "company": "Core AI Holdings, Inc.",
-      "ticker": "CHAI",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E227b124d4f2f4bc87e6f4d1338d6dad382bfa05767ccfe16ba9e9cdb75951ddc",
-      "company": "Bullfrog AI Holdings, Inc.",
-      "ticker": "BFRG",
-      "exDate": "2026-11-30",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb0706ca0899a185c898834f49271ce117aecb2178c75d8b2fd217223bd942cce",
-      "company": "Youxin Technology Ltd",
-      "ticker": "YAAS",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7c928321638a69c190fab50a0990801585c9d4777567caf3b1d6b7b5e68d07e9",
-      "company": "Wisr Ltd",
-      "ticker": "WSRLF",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-100",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E0ddf412d5c9d19d6ffd9b925dfea305a57f299a5ca8036f4b63e16f4abb69f0f",
-      "company": "TKPTF",
-      "ticker": "TKPTF",
-      "exDate": "2026-11-27",
-      "ratio": "3-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ecf31a0ad0e3d74007be2f614a591b06ccdccf9d224998c2649612b8f0dd9afd6",
-      "company": "SciSparc Ltd.",
-      "ticker": "SPRC",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb6cfe72ccb2f1132fe71b82d413c8ab5a01d7e5b549ff20f0a6e5700b40c329b",
-      "company": "Compower Ltd.",
-      "ticker": "SGLY",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E0b6dcebd4b0c8fa424f40f253d1754f21659870ac32453dfe82912b29322325e",
-      "company": "PKMNF",
-      "ticker": "PKMNF",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-100",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E8e8a2dad3276b950e6b39cecd5d385ed5507b465bf8ef656bc907346dd29e820",
-      "company": "Profusa, Inc.",
-      "ticker": "PFSA",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-8",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E31a6535a97fc42c9e5c79e05fdd7e0d0650c3546554c5ff7f688530e2e3b4a0c",
-      "company": "MPHSF",
-      "ticker": "MPHSF",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6431beb80e1c517d380e6b9c8fbb9e9ac0186341a382dfdef2252819ef07c61b",
-      "company": "INLIF Limited",
-      "ticker": "INLF",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-16",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed87fe14bf820c93b6a87fea602048b8976fe383291265bd2dfa3984dc2fffe86",
-      "company": "INNEOVA Holdings Limited",
-      "ticker": "INEO",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E31d3d7a2d28026a2f2f6a2b4ad5624122d270aa0ccfdb4e8d343fe64b3ff7759",
-      "company": "Huadi International Group Co., Ltd.",
-      "ticker": "HUDI",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-8",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5dda00bcf0b2046fc364147b32c0dc3a196542ad0ee7ad32105ec1587c5a585c",
-      "company": "GMEX Robotics Corporation",
-      "ticker": "GMEX",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-19",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ec6d65f46f1b66fc2a44be881bd16e70d25dca4b979f46490b63d9d097453d3d6",
-      "company": "DAFVF",
-      "ticker": "DAFVF",
-      "exDate": "2026-11-27",
-      "ratio": "4-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E122bac7af194ea4425106b8b03d76c5eb2a5d9c5a7785154fbab45aecc4f0401",
-      "company": "Asiasec Properties Limited",
-      "ticker": "APYLF",
-      "exDate": "2026-11-27",
-      "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
