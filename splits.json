@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-08T03:16:50.621Z",
+  "lastUpdated": "2026-12-09T00:28:25.869Z",
   "totalRecords": 105,
-  "newThisScan": 4,
+  "newThisScan": 5,
   "splits": [
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
@@ -12,6 +12,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ef11bd0e66f4d9fb4b91a545f042fd89bcf6a6d31592312410657a3de32c12aa9",
+      "company": "Youlife Group Inc.",
+      "ticker": "YOUL",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -55,7 +66,7 @@
       "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -77,7 +88,7 @@
       "ratio": "1-for-4",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -198,7 +209,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -268,6 +279,28 @@
       "source": "polygon"
     },
     {
+      "id": "Edcec9d9d359fe633324ce128a0b0a533a59dc641fd58e6eb32062988221b7468",
+      "company": "TMXAF",
+      "ticker": "TMXAF",
+      "exDate": "2026-12-09",
+      "ratio": "1-for-14",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E5ac82a3635326df8256ac069b0468ceb13a7ae82037c78777cf3fc29d7afd632",
+      "company": "The Generation Essentials Group",
+      "ticker": "TGE",
+      "exDate": "2026-12-09",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ede1f3b9c832151f8b4d7e68f36a5e54fc6eee8658ce0861bbf411ed4154a1f57",
       "company": "Leverage Shares 2X Long SNDK Da",
       "ticker": "SNDG",
@@ -286,7 +319,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -309,6 +342,17 @@
       "type": "reverse",
       "isETF": true,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E98b51947ee3152ddf2662a420505f4e550707112f473328c67995942513a9930",
+      "company": "Dubber Corporation Limited",
+      "ticker": "DUBRF",
+      "exDate": "2026-12-09",
+      "ratio": "1-for-50",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -390,12 +434,12 @@
     },
     {
       "id": "Ed2a13fe046c3df12270e53021a353e8c5b5801708a31a58bf9f0822cde84dc3d",
-      "company": "Tradr 2X Long Sndk Daily ETF",
+      "company": "SNXX",
       "ticker": "SNXX",
       "exDate": "2026-12-08",
       "ratio": "1-for-8",
       "type": "reverse",
-      "isETF": true,
+      "isETF": false,
       "isNew": false,
       "source": "polygon"
     },
@@ -485,6 +529,17 @@
       "type": "reverse",
       "isETF": true,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E13694d55623f5399bdec45078a60098383a702bcc80675fe81edb711036fd4bc",
+      "company": "Valcerta Global, Inc",
+      "ticker": "IVHI",
+      "exDate": "2026-12-08",
+      "ratio": "1-for-1000",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -951,7 +1006,7 @@
     },
     {
       "id": "E9aab5ac8aa28ddf587aa9759d4144d0ff1a416dcf9f3e757607fb7de060cddad",
-      "company": "The Growhub Limited",
+      "company": "The GrowHub Limited Class A Ordinary Shares",
       "ticker": "TGHL",
       "exDate": "2026-12-02",
       "ratio": "1-for-10",
@@ -995,7 +1050,7 @@
     },
     {
       "id": "E70b11fae58784b5c1055061cc423c219d2e4e55ea4ad1f583945ab4f00df377f",
-      "company": "Skycap Investment Holdings Inc.",
+      "company": "Skycap Investment Holdings Inc",
       "ticker": "LIMFF",
       "exDate": "2026-12-02",
       "ratio": "1-for-105",
@@ -1100,61 +1155,6 @@
       "ratio": "1-for-16",
       "type": "reverse",
       "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E96b22580890da4537937d4f69635161ebcde757fd9ff05a511e262fb2e57eeb6",
-      "company": "Vivakor, Inc.",
-      "ticker": "VIVK",
-      "exDate": "2026-12-01",
-      "ratio": "1-for-15",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E3be44539145cf97d58b4293cdec2d0a18613fdb485be55d062e9019f8e62a665",
-      "company": "TruGolf Holdings, Inc.",
-      "ticker": "TRUG",
-      "exDate": "2026-12-01",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7033a0d8b75a578ad7fcf52bbb895efea9ff12b2d6e8de92f93a0991c34cddf5",
-      "company": "Glenmede Global Secured Options Adv",
-      "ticker": "NOVIX",
-      "exDate": "2026-12-01",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6c18757b93307f8d14c2b1a7517a3dc1094cbef0bce353f46b450c9f2c6213d7",
-      "company": "Haoxin Holdings Limited",
-      "ticker": "HXHX",
-      "exDate": "2026-12-01",
-      "ratio": "1-for-18",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9ce07dde5fc0944d2519fb7984df13546b78fa607a2a39aebcf7a863477e118d",
-      "company": "Curis, Inc.",
-      "ticker": "CRIS",
-      "exDate": "2026-12-01",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": false,
       "isNew": false,
       "source": "polygon"
     }
