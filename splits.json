@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-09T00:28:25.869Z",
-  "totalRecords": 105,
-  "newThisScan": 5,
+  "lastUpdated": "2026-12-10T04:49:27.371Z",
+  "totalRecords": 89,
+  "newThisScan": 4,
   "splits": [
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
@@ -22,7 +22,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -235,6 +235,17 @@
       "source": "polygon"
     },
     {
+      "id": "E784ef8655eeb485b72c76b7d96d7e33a6dd74547e786e66a47bbb533e5ad3c86",
+      "company": "Zhongchao Inc.",
+      "ticker": "ZCMD",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-83",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E008ce9ef8f807131a2e3b2c4b55076f9851b2ce363b5933bd8dc51117387a116",
       "company": "Virax Biolabs Group Limited",
       "ticker": "VRAX",
@@ -254,6 +265,28 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ed75f3dfa6ca100665b65298858c017f68f025afb21cce247ceb48114908c3d60",
+      "company": "JIADE Limited",
+      "ticker": "JDZG",
+      "exDate": "2026-12-11",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ecac2136bdd090fa29d9fb0a0dc177fd034058f8b6226343c0a11e711c29c6ed0",
+      "company": "Cypherpunk Technologies Inc.",
+      "ticker": "CYPH",
+      "exDate": "2026-12-11",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -279,6 +312,17 @@
       "source": "polygon"
     },
     {
+      "id": "Eba7ba85f5281dcdb35a5b01ee83d335795d64e02a44d83e873396d2579b6ce82",
+      "company": "AI Financial Corporation",
+      "ticker": "AIFC",
+      "exDate": "2026-12-10",
+      "ratio": "1-for-40",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Edcec9d9d359fe633324ce128a0b0a533a59dc641fd58e6eb32062988221b7468",
       "company": "TMXAF",
       "ticker": "TMXAF",
@@ -286,7 +330,7 @@
       "ratio": "1-for-14",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -297,7 +341,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -352,7 +396,7 @@
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -434,12 +478,12 @@
     },
     {
       "id": "Ed2a13fe046c3df12270e53021a353e8c5b5801708a31a58bf9f0822cde84dc3d",
-      "company": "SNXX",
+      "company": "Tradr 2X Long Sndk Daily ETF",
       "ticker": "SNXX",
       "exDate": "2026-12-08",
       "ratio": "1-for-8",
       "type": "reverse",
-      "isETF": false,
+      "isETF": true,
       "isNew": false,
       "source": "polygon"
     },
@@ -539,7 +583,7 @@
       "ratio": "1-for-1000",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -676,7 +720,7 @@
     },
     {
       "id": "Ec40971465323dd648f3c9764ffca4714bddd88598e48ae007c126b17a0c78494",
-      "company": "Standard BioTools Inc.",
+      "company": "Treeline Biosciences, Inc.",
       "ticker": "LAB",
       "exDate": "2026-12-07",
       "ratio": "2-for-1",
@@ -874,7 +918,7 @@
     },
     {
       "id": "Ed6b0ae1638092a866eeeb3e338429ac895b816d24ff9698e72caef40b7c3bb9e",
-      "company": "LibertyStream Infrastructure Partners Inc.",
+      "company": "LibertyStream Infrastructure Partners Inc",
       "ticker": "VLTLF",
       "exDate": "2026-12-03",
       "ratio": "1-for-25",
@@ -885,7 +929,7 @@
     },
     {
       "id": "Ea809ef169e78791b2e48a5a2cdd89d2d00af97bf32d1a9c5a54eef6562129468",
-      "company": "Sirios Mining Inc.",
+      "company": "Sirios Resources Inc",
       "ticker": "SIREF",
       "exDate": "2026-12-03",
       "ratio": "1-for-15",
@@ -907,7 +951,7 @@
     },
     {
       "id": "E45cee1c345b59246d68f72f8c924540631047446f140eff0743bc8036662647d",
-      "company": "GoGo AI Network Inc.",
+      "company": "GoGo AI Network Inc",
       "ticker": "GOGAF",
       "exDate": "2026-12-03",
       "ratio": "1-for-10",
@@ -935,226 +979,6 @@
       "ratio": "1-for-100",
       "type": "reverse",
       "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ec4929e6547b8034cc691cfef7bf55cbce523664b671654089e7745d280985caf",
-      "company": "Anvil Gold & Copper Inc.",
-      "ticker": "XPRCF",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7c94951b2f2e44ebd6f001444fe9be3ceef8b1e4c40c64196a2bbb300fd87138",
-      "company": "Tradr 2X Long XNDU Daily ETF",
-      "ticker": "XNDX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-40",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E632a16efcfcfc642c0269a0801991a7753882305bf7ce42fc8c31dbc3234a0cf",
-      "company": "Tradr 2X Long USAR Daily ETF",
-      "ticker": "USAX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-16",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E43dde83b0af94d8138fc8ccc544278f0ffd00f7fa17679a25cdd9c3a928e8f27",
-      "company": "Eureka Metals Corp.",
-      "ticker": "UREKF",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb0e296bddf56790315104f2c42223203f9fcc83982c1c4a3354279c9783913df",
-      "company": "Tradr 2X Long TTMI Daily ETF",
-      "ticker": "TTMX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-16",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E35b98f17a97802c57042e26e9e16a6683475fe17b183c9310ae72dc768299490",
-      "company": "Theriva Biologics, Inc.",
-      "ticker": "TOVX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9aab5ac8aa28ddf587aa9759d4144d0ff1a416dcf9f3e757607fb7de060cddad",
-      "company": "The GrowHub Limited Class A Ordinary Shares",
-      "ticker": "TGHL",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E23cce103263bcd6fb9176ffdd64bea75b028610d127b1602b06427386f683c3a",
-      "company": "60 Degrees Pharmaceuticals, Inc.",
-      "ticker": "SXTP",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-7",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E67d8fe1cc6f85e6ce5ac59806dfd30d1f519ec50153b962565e5e281395ef78f",
-      "company": "Tradr 2X Long QNT Daily ETF",
-      "ticker": "QNTU",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb8ddb83649be2d8dbd3582c0bcc672affad2895b1e13b9cd68792dc291454cb8",
-      "company": "Tradr 2X Long OPEN Daily ETF",
-      "ticker": "OPEX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-14",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E70b11fae58784b5c1055061cc423c219d2e4e55ea4ad1f583945ab4f00df377f",
-      "company": "Skycap Investment Holdings Inc",
-      "ticker": "LIMFF",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-105",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E0a54eed87df3364e63e92d4148d281c21802efd799a4404c141ceb99a06c80df",
-      "company": "Tradr 2X Long IREN Daily ETF",
-      "ticker": "IREX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6261292a8ca16ddb60bc2e4f0a6f1f02005966a40cd4929c07f59c7d70085f8d",
-      "company": "American Commercial Bancshares, Inc.",
-      "ticker": "FOTB",
-      "exDate": "2026-12-02",
-      "ratio": "10-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef89c16e0023022bc06dfbf27bd58d9d0046b891d03132cae0da3a125abe306e5",
-      "company": "Tradr 2X Long FLY Daily ETF",
-      "ticker": "FLYT",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed503fb3f602355c5872487328624e463529860931c196883471cf193ac23b7a8",
-      "company": "Tradr 2X Long CLSK Daily ETF",
-      "ticker": "CLSX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-14",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E636b4ebe4c59474556480c46761c9010bc8db25a8cdb28c1e41cb233da2e0364",
-      "company": "CLSIF",
-      "ticker": "CLSIF",
-      "exDate": "2026-12-02",
-      "ratio": "11-for-10",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E12cb251ea7b2e77acb3214a2be24604d8a76d36ff83323f81d657f7e3d00ae70",
-      "company": "Tradr 2X Long CBRS Daily",
-      "ticker": "CBRX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-16",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E44ba0cb56104376b7b2581fe53e0a990c74772375894ab05533cc216633f8a0e",
-      "company": "Tradr 2X Long ASTS Daily ETF",
-      "ticker": "ASTX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E65ef2674ad0c7da9999456602d003ad8b37877473d50184bfe84a159540a7f44",
-      "company": "Tradr 2X Long APLD Daily ETF",
-      "ticker": "APLX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7aa322cbf6250ecf7d892f4602ddfc26db140c0c1bf4f3a67dc342f0ad9daf64",
-      "company": "Tradr 2X Long AAOI Daily ETF",
-      "ticker": "AAOX",
-      "exDate": "2026-12-02",
-      "ratio": "1-for-16",
-      "type": "reverse",
-      "isETF": true,
       "isNew": false,
       "source": "polygon"
     }
