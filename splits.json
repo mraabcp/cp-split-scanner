@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-10T04:49:27.371Z",
-  "totalRecords": 89,
-  "newThisScan": 4,
+  "lastUpdated": "2026-12-11T06:53:12.810Z",
+  "totalRecords": 90,
+  "newThisScan": 7,
   "splits": [
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
@@ -242,7 +242,7 @@
       "ratio": "1-for-83",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -257,6 +257,28 @@
       "source": "polygon"
     },
     {
+      "id": "E5863d0db64b85e762eea2e9a501a714e244d63e1398e814ae206333edd9c04df",
+      "company": "Ruanyun Edai Technology Inc.",
+      "ticker": "RYET",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E08a55aa6332b52b5109d1f6e6a69491dd6371ebdc208c9a3ca7c0447150da496",
+      "company": "Processa Pharmaceuticals, Inc.",
+      "ticker": "PCSA",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-9",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E9da78e2ce836e225bad58f13f2084d40d3862a0366abf9a79b2ed860b434d853",
       "company": "Hermès International Société en commandite par actions",
       "ticker": "HESAY",
@@ -268,9 +290,64 @@
       "source": "polygon"
     },
     {
+      "id": "Efa2e8e398567d13022026b6a9b438e52c1f9d36de9b73b42ae7a11c6e7b41092",
+      "company": "Gamehaus Holdings Inc.",
+      "ticker": "GMHS",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ec2233592d7af2cdb4e4529484f68e39f81a89da6b7e36926d9aba03267293ead",
+      "company": "Cenntro Inc.",
+      "ticker": "CENN",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-25",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E08f38991d98d84b876cf72b2f7873adcf45bd26c6173b63d993a6a7f21131e15",
+      "company": "Barksdale Resources Corp.",
+      "ticker": "BRKCF",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E74cf94bcc11e9c6e70d088e0a417ab7fbe0b89ba856fea4ecbad35f388005571",
+      "company": "Powermax Minerals Inc.",
+      "ticker": "PWMXF",
+      "exDate": "2026-12-11",
+      "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ed75f3dfa6ca100665b65298858c017f68f025afb21cce247ceb48114908c3d60",
       "company": "JIADE Limited",
       "ticker": "JDZG",
+      "exDate": "2026-12-11",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E4d016d29b1493af276061266cf0ebd127c240cd86cbb3f1283f41cc5873665be",
+      "company": "Helport AI Limited",
+      "ticker": "HPAI",
       "exDate": "2026-12-11",
       "ratio": "1-for-20",
       "type": "reverse",
@@ -286,7 +363,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -302,7 +379,7 @@
     },
     {
       "id": "Eb518b6b0af887204148fde3ddf6d611458a446dc56557c7fecf169296c0d5f3f",
-      "company": "Blink Charging Co.",
+      "company": "Blink Energy Co.",
       "ticker": "BLNK",
       "exDate": "2026-12-11",
       "ratio": "1-for-30",
@@ -319,7 +396,7 @@
       "ratio": "1-for-40",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -786,7 +863,7 @@
     },
     {
       "id": "E447855d37c83bbf4f3b4e99477a7ec1d36ce4eb52eb7fd29756f5d9ac242bde2",
-      "company": "Vitasora Health Limited",
+      "company": "Vitasora Health Ltd",
       "ticker": "VHLUF",
       "exDate": "2026-12-04",
       "ratio": "1-for-50",
@@ -885,7 +962,7 @@
     },
     {
       "id": "E3a01cb8f2cf139857a6abdecc73e9f03dc29c6cd7b2f3d6618eb1f2ed815915f",
-      "company": "Foodverse Holding Limited",
+      "company": "CCH Holdings Ltd",
       "ticker": "CCHH",
       "exDate": "2026-12-04",
       "ratio": "1-for-3",
@@ -907,76 +984,10 @@
     },
     {
       "id": "E6b1935a6d79abd97afbef35bd78cba0e4bf2664d9fff6ad34ede363b84ef5277",
-      "company": "Atomic Minerals Corporation",
+      "company": "Atomic Minerals Corp",
       "ticker": "ATMMF",
       "exDate": "2026-12-04",
       "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed6b0ae1638092a866eeeb3e338429ac895b816d24ff9698e72caef40b7c3bb9e",
-      "company": "LibertyStream Infrastructure Partners Inc",
-      "ticker": "VLTLF",
-      "exDate": "2026-12-03",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ea809ef169e78791b2e48a5a2cdd89d2d00af97bf32d1a9c5a54eef6562129468",
-      "company": "Sirios Resources Inc",
-      "ticker": "SIREF",
-      "exDate": "2026-12-03",
-      "ratio": "1-for-15",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5afde66357fff76db349799ca683d8bf1e68082afe2bae0be418a68375c0398d",
-      "company": "Lyons Bancorp Inc.",
-      "ticker": "LYBC",
-      "exDate": "2026-12-03",
-      "ratio": "2-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E45cee1c345b59246d68f72f8c924540631047446f140eff0743bc8036662647d",
-      "company": "GoGo AI Network Inc",
-      "ticker": "GOGAF",
-      "exDate": "2026-12-03",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6c7f54040ddbf8778504d72b1f1624d0f1b77f6a55ee96a392efd80ee1131d6d",
-      "company": "Fitness Champs Holdings Limited",
-      "ticker": "FCHL",
-      "exDate": "2026-12-03",
-      "ratio": "1-for-200",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ec84d0863d3eb882901f92c079af75f492dbd3dcebe4bc17be25f82ac8f06b9ed",
-      "company": "Chanson International Holding",
-      "ticker": "CHSN",
-      "exDate": "2026-12-03",
-      "ratio": "1-for-100",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
