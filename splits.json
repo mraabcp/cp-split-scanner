@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-11T06:53:12.810Z",
-  "totalRecords": 90,
-  "newThisScan": 7,
+  "lastUpdated": "2026-12-12T06:51:35.052Z",
+  "totalRecords": 84,
+  "newThisScan": 6,
   "splits": [
+    {
+      "id": "Eebfec70474a8d4caf1ba0777d4097e69067f893250ffe0816aff9ce867810c6a",
+      "company": "Hitachi Construction Machinery Co., Ltd.",
+      "ticker": "HTCMY",
+      "exDate": "2027-01-05",
+      "ratio": "3-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
     {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
       "company": "Mitsui O.S.K. Lines, Ltd.",
@@ -82,7 +93,7 @@
     },
     {
       "id": "E5a5de7bf2256d3ba9f80ddb860f9e0f7e73845118459738aeebfa0114364b9f3",
-      "company": "PGIM Jennison Health Sciences C",
+      "company": "PHLCX",
       "ticker": "PHLCX",
       "exDate": "2026-12-16",
       "ratio": "1-for-4",
@@ -224,6 +235,17 @@
       "source": "polygon"
     },
     {
+      "id": "E7f9d3bdd1c5f68f94eff71622b66f3d9cde6ad352e4628dd8c7577182c628a31",
+      "company": "Blue Gold Limited",
+      "ticker": "BGL",
+      "exDate": "2026-12-15",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Eab4c41c98578bc16944a7e6efad683cd3311339fb0544056db7dd1bc9517dc23",
       "company": "Tradr 2X Long ACHR Daily ETF",
       "ticker": "ARCX",
@@ -257,6 +279,17 @@
       "source": "polygon"
     },
     {
+      "id": "E818cf33e1713687fe6ddd51b9924bc7e05cc72b08b2c99191dc93fe82abedba9",
+      "company": "Spark Energy Minerals Inc.",
+      "ticker": "SPARF",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E5863d0db64b85e762eea2e9a501a714e244d63e1398e814ae206333edd9c04df",
       "company": "Ruanyun Edai Technology Inc.",
       "ticker": "RYET",
@@ -264,7 +297,7 @@
       "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -275,7 +308,7 @@
       "ratio": "1-for-9",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -297,6 +330,28 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ee5e780f4bbf6686fb326cfc0b131b155bf7bb3df91054c38cdf093551673d4fb",
+      "company": "Fulcrum Therapeutics, Inc.",
+      "ticker": "FULC",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E16069d7e14f378a7208d91b93f843cae4ae3504fbb58c4db0937928c684b2e86",
+      "company": "Diginex Limited",
+      "ticker": "DGNX",
+      "exDate": "2026-12-14",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
       "isNew": true,
       "source": "polygon"
     },
@@ -308,7 +363,7 @@
       "ratio": "1-for-25",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -319,7 +374,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -328,6 +383,17 @@
       "ticker": "PWMXF",
       "exDate": "2026-12-11",
       "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E7f4b2d0f15e93ff4c67e8a84f23f34e79ae1f70ac3af6cd8a5127f453f3a50f3",
+      "company": "Montego Resources Inc.",
+      "ticker": "MONGF",
+      "exDate": "2026-12-11",
+      "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
       "isNew": true,
@@ -352,7 +418,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -797,7 +863,7 @@
     },
     {
       "id": "Ec40971465323dd648f3c9764ffca4714bddd88598e48ae007c126b17a0c78494",
-      "company": "Treeline Biosciences, Inc.",
+      "company": "Standard BioTools Inc.",
       "ticker": "LAB",
       "exDate": "2026-12-07",
       "ratio": "2-for-1",
@@ -856,138 +922,6 @@
       "ticker": "ABTS",
       "exDate": "2026-12-07",
       "ratio": "1-for-22",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E447855d37c83bbf4f3b4e99477a7ec1d36ce4eb52eb7fd29756f5d9ac242bde2",
-      "company": "Vitasora Health Ltd",
-      "ticker": "VHLUF",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9bec4d864a591604aa824d52f15a5cfc9151c26ed9dce2c871b8ff880ccb97bc",
-      "company": "Leverage Shares 2X Long UUUU Daily ETF",
-      "ticker": "UUUG",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E2b4c97561de5dfe946b682ab8ccde167fb04811b7150bf81be6d60368f9c59d0",
-      "company": "Leverage Shares 2X Long USAR Daily ETF",
-      "ticker": "USGG",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed25bbd52199ae6b7adad66ca7e44c4a279c61d87541ce059830dd679f63a1eaa",
-      "company": "Leverage Shares 2X Long ONDS Daily ETF",
-      "ticker": "ONDG",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef8f23b533b21f4f4180777e261bb5e991fd76c3a3994c7e0da36b65bc0195d35",
-      "company": "Leverage Shares 2X Long MP Daily ETF",
-      "ticker": "MPG",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E601213a83ff75b910d6be0bdc85cd5fbfb75c555b8bf6ea86c32fdbe7d92deab",
-      "company": "MDxHealth SA",
-      "ticker": "MDXH",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7e8300d67ee28f9795d3810a99f2349bcd9a62b0a68e4246c1c0562cff4ad36e",
-      "company": "Leverage Shares 2X Long IREN Daily ETF",
-      "ticker": "IREG",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-15",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9867aef7ef1d2167e91a8937456090cccf7e13858fe0ca2c9c118c64c752fc87",
-      "company": "Innoviz Technologies Ltd.",
-      "ticker": "INVZ",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E3bf3cdf6ddc8ed5aa4ce8626420252bbfed85b3aa3e08c4910adbcd2cae41437",
-      "company": "Leverage Shares 2X Long CIFR Daily ETF",
-      "ticker": "CIFG",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E3a01cb8f2cf139857a6abdecc73e9f03dc29c6cd7b2f3d6618eb1f2ed815915f",
-      "company": "CCH Holdings Ltd",
-      "ticker": "CCHH",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-3",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb4db6790977d9a55262ee9039f3b81f9a12efade84538be88a14171c9a05e752",
-      "company": "Canaan Inc.",
-      "ticker": "CAN",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6b1935a6d79abd97afbef35bd78cba0e4bf2664d9fff6ad34ede363b84ef5277",
-      "company": "Atomic Minerals Corp",
-      "ticker": "ATMMF",
-      "exDate": "2026-12-04",
-      "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
