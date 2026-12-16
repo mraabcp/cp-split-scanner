@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-16T06:52:04.875Z",
-  "totalRecords": 68,
-  "newThisScan": 2,
+  "lastUpdated": "2026-12-16T21:59:10.062Z",
+  "totalRecords": 80,
+  "newThisScan": 12,
   "splits": [
     {
       "id": "E6824413f3fb799bee9826b3b40ed3ec3c9d66f39b2a05f6361203ea1c834e18a",
@@ -26,6 +26,39 @@
       "source": "polygon"
     },
     {
+      "id": "Ea0fe3248ff6dcef079e7ea458fc4a3deb500ef78eb9306b5d5a5f2f972dc4391",
+      "company": "SNFTF",
+      "ticker": "SNFTF",
+      "exDate": "2026-12-29",
+      "ratio": "3-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Eef3de670c2686a859124b9b5497fe0ea2a9df5e7738638756aa14a117e2917dc",
+      "company": "SFTHF",
+      "ticker": "SFTHF",
+      "exDate": "2026-12-29",
+      "ratio": "2-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E4588f93662f7e5023ab07f19eb8ba1c72d4d192926a754028f1c8a702cc37874",
+      "company": "PILLAR Corporation",
+      "ticker": "NLLRF",
+      "exDate": "2026-12-29",
+      "ratio": "3-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E60b99cce9004b6463cc862881c6f8f2929c216ec17470d0159ef0a30753fa390",
       "company": "Mitsui O.S.K. Lines, Ltd.",
       "ticker": "MSLOF",
@@ -34,6 +67,50 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Eeb92be9f8d351d7649079120f89ba7f452e598241d4e4859b9881c0980740813",
+      "company": "MEC Company Ltd.",
+      "ticker": "MECGF",
+      "exDate": "2026-12-29",
+      "ratio": "3-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E6f29a82b34ec3183c9e0e5ee4f86e495229ff95c11033282872c06c0723d0174",
+      "company": "Hitachi Construction Machinery Co., Ltd.",
+      "ticker": "HTCMF",
+      "exDate": "2026-12-29",
+      "ratio": "3-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E69da9a771ca1a75fa7b6001f8792b57a89f8dda28c82a3980998490e57451e1e",
+      "company": "Hoshizaki Corporation",
+      "ticker": "HSHIF",
+      "exDate": "2026-12-29",
+      "ratio": "2-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E3191fa596686f99d1ae0ccdb61c5a4e2a12fa9a1fbc2c0f7cfee58409d3536e6",
+      "company": "HORIBA, Ltd.",
+      "ticker": "HRIBF",
+      "exDate": "2026-12-29",
+      "ratio": "5-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -114,6 +191,28 @@
       "source": "polygon"
     },
     {
+      "id": "E11e1f7bb60505d5c0e4f485963e7bee7ae249307daaab63e800a44d07dbaacf6",
+      "company": "PTL Limited",
+      "ticker": "ZYN",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-12",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Efb7525aae3871c979778a99d0295bf1e7c73409325c2702e97479842fa3dccc6",
+      "company": "WF Holding Limited",
+      "ticker": "WFF",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ef2816c17afbeda5dbb4c6931646047ab9c57022f78d1f91045edeb8f3cf81577",
       "company": "PRWDF",
       "ticker": "PRWDF",
@@ -122,6 +221,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E7c167af9a6cc8a2b2c810302605ff9c07527df6cee133ebd0cb0a0e6ab701674",
+      "company": "Digital Currency X Technology Inc.",
+      "ticker": "DCX",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -136,6 +246,17 @@
       "source": "polygon"
     },
     {
+      "id": "Ecd02e921ede57c77f6407e8b1474befb1d733c633539a0ab38c3b28315ac800a",
+      "company": "Autozi Internet Technology (Global) Ltd.",
+      "ticker": "AZI",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-50",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E75524b8060531f9964d087c4bfdaba55cf488253a53532192a3d0a3cb107c4d3",
       "company": "Tokenwell Platforms Inc.",
       "ticker": "TWELF",
@@ -147,6 +268,17 @@
       "source": "polygon"
     },
     {
+      "id": "Eefa778130e1542468f5e63e38daeae7b26fdf56f7d84069437ca6635ea3c8a99",
+      "company": "Powell Max Limited",
+      "ticker": "PMAX",
+      "exDate": "2026-12-17",
+      "ratio": "1-for-4",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E1af50f7ac386a09a093166ec63e0fde79d8d5787ece307e97c3c3e377b87bf99",
       "company": "MXTLF",
       "ticker": "MXTLF",
@@ -154,7 +286,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -176,7 +308,7 @@
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
