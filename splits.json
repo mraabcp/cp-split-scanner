@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-16T21:59:10.062Z",
-  "totalRecords": 80,
-  "newThisScan": 12,
+  "lastUpdated": "2026-12-17T18:46:58.476Z",
+  "totalRecords": 71,
+  "newThisScan": 5,
   "splits": [
     {
       "id": "E6824413f3fb799bee9826b3b40ed3ec3c9d66f39b2a05f6361203ea1c834e18a",
@@ -33,7 +33,7 @@
       "ratio": "3-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -44,7 +44,7 @@
       "ratio": "2-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -55,7 +55,7 @@
       "ratio": "3-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -77,7 +77,7 @@
       "ratio": "3-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -88,7 +88,7 @@
       "ratio": "3-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -99,7 +99,7 @@
       "ratio": "2-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -109,6 +109,17 @@
       "exDate": "2026-12-29",
       "ratio": "5-for-1",
       "type": "forward",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ef66265c6652a1b7a3283a771d356cdf9ffa54a8243fda004c908b87f150a8406",
+      "company": "Faraday Future Intelligent Electric Inc.",
+      "ticker": "FFAI",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-80",
+      "type": "reverse",
       "isETF": false,
       "isNew": true,
       "source": "polygon"
@@ -158,6 +169,28 @@
       "source": "polygon"
     },
     {
+      "id": "E4007f0ab93996fdb72c8d5efdd2d76741337221d6cbe82f67f469b5a154bd5a7",
+      "company": "Maris-Tech Ltd.",
+      "ticker": "MTEKW",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E00cf24e0806eab3132ed837d76458a65d64ad310464ba9968fdbf6bf7425ce40",
+      "company": "Maris-Tech Ltd.",
+      "ticker": "MTEK",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E5bde4e95c91eca6cab1bad93993075c29d0a18d80aeadb6cde75be094eb503f1",
       "company": "Kairos Pharma, Ltd.",
       "ticker": "KAPA",
@@ -198,6 +231,17 @@
       "ratio": "1-for-12",
       "type": "reverse",
       "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Eebd6e631a0267a4a36d51e486ea0f97dbffafceef3837431eddbe938ebfefa68",
+      "company": "Zeta Network Group",
+      "ticker": "ZNB",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-8",
+      "type": "reverse",
+      "isETF": false,
       "isNew": true,
       "source": "polygon"
     },
@@ -209,7 +253,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -229,6 +273,17 @@
       "ticker": "DCX",
       "exDate": "2026-12-18",
       "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E63c623066caa7f59815c8fcb1172b1ed5657712f93ca919eed38ddd23ff141bb",
+      "company": "Australian Oilseeds Holdings Limited",
+      "ticker": "COOT",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-80",
       "type": "reverse",
       "isETF": false,
       "isNew": true,
@@ -253,7 +308,7 @@
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -275,12 +330,12 @@
       "ratio": "1-for-4",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
       "id": "E1af50f7ac386a09a093166ec63e0fde79d8d5787ece307e97c3c3e377b87bf99",
-      "company": "MXTLF",
+      "company": "Metalex Ventures Ltd.",
       "ticker": "MXTLF",
       "exDate": "2026-12-17",
       "ratio": "1-for-10",
@@ -726,160 +781,6 @@
       "ratio": "1-for-40",
       "type": "reverse",
       "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Edcec9d9d359fe633324ce128a0b0a533a59dc641fd58e6eb32062988221b7468",
-      "company": "TMXAF",
-      "ticker": "TMXAF",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-14",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5ac82a3635326df8256ac069b0468ceb13a7ae82037c78777cf3fc29d7afd632",
-      "company": "The Generation Essentials Group",
-      "ticker": "TGE",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-15",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ede1f3b9c832151f8b4d7e68f36a5e54fc6eee8658ce0861bbf411ed4154a1f57",
-      "company": "Leverage Shares 2X Long SNDK Da",
-      "ticker": "SNDG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Efe4ae47d24d528994937fb913e6083cb2aa69f45ea0ab2fb2118dc10ebc0cf79",
-      "company": "ParaZero Technologies Ltd.",
-      "ticker": "PRZO",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E13b28ecd46a064088231f3c881ec7636bd09257a3641d554a634350981c4d9e1",
-      "company": "Leverage Shares 2X Long FPS Dai",
-      "ticker": "FPSX",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ea3c56d088824c16a63e0cc514d35d34b7abb64fb23443736b50d0bca1d7e720b",
-      "company": "Leverage Shares 2X Long FORM Da",
-      "ticker": "FOMG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E98b51947ee3152ddf2662a420505f4e550707112f473328c67995942513a9930",
-      "company": "Dubber Corporation Limited",
-      "ticker": "DUBRF",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7ef803043cfb5bb2a2ade49f6ccad3a7c8d91b09bff10bba1d1170fb62808e5b",
-      "company": "Leverage Shares 2X Long COHR Da",
-      "ticker": "COHH",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E0224c6d0a6ca07aff9e750485a3bfdc53e118c1b544d6ced94a0960c36a1fe9a",
-      "company": "Leverage Shares 2X Long CIEN Da",
-      "ticker": "CIEG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E47da53c312cbfb9675cae247d76a70a6ca4a2cba64a0afdec1abb57275fabb1e",
-      "company": "Leverage Shares 2X Long CBRS Daily ETF",
-      "ticker": "CBRG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-40",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E29f502f0114756f46e6cdaa7a2795b976b426e19d4d60bf19dfade86ff9d9293",
-      "company": "Leverage Shares 2X Long AXTI Da",
-      "ticker": "AXTL",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-40",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7c57ba2a5929882b540b0fbad6503f112085ce85954fc7b855363fc01fc5caa5",
-      "company": "Leverage Shares 2X Long ASTS Da",
-      "ticker": "ASTG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5e473f72c3a24b517c1fdeb0ade24627ade567757ff5f408c6f9f14ead17b1f5",
-      "company": "Leverage Shares 2X Long AEHR Da",
-      "ticker": "AEHG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb71c5e63d9eb2ca412c6b298be5eae9bf931adb11f973b7e4c617c3d60653816",
-      "company": "Leverage Shares 2X Long AAOI Da",
-      "ticker": "AAOG",
-      "exDate": "2026-12-09",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": true,
       "isNew": false,
       "source": "polygon"
     }
