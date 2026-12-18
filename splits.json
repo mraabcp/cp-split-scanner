@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-17T18:46:58.476Z",
-  "totalRecords": 71,
-  "newThisScan": 5,
+  "lastUpdated": "2026-12-18T18:32:43.580Z",
+  "totalRecords": 85,
+  "newThisScan": 15,
   "splits": [
     {
       "id": "E6824413f3fb799bee9826b3b40ed3ec3c9d66f39b2a05f6361203ea1c834e18a",
@@ -15,6 +15,17 @@
       "source": "polygon"
     },
     {
+      "id": "Eac66855443dd869f70d76346c80b51d079dfe3bb2b1bec485dbcedb97fa6295d",
+      "company": "Biodexa Pharmaceuticals Plc",
+      "ticker": "BDRX",
+      "exDate": "2027-01-06",
+      "ratio": "1-for-40",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Eebfec70474a8d4caf1ba0777d4097e69067f893250ffe0816aff9ce867810c6a",
       "company": "Hitachi Construction Machinery Co., Ltd.",
       "ticker": "HTCMY",
@@ -23,6 +34,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E3f8bb28eaf746bbbec9a8905c142d027ea4bc586c5763f9e07685ec0486a20f3",
+      "company": "Redwood Trust, Inc.",
+      "ticker": "RWT",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -121,7 +143,7 @@
       "ratio": "1-for-80",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -169,6 +191,94 @@
       "source": "polygon"
     },
     {
+      "id": "E1d0d4d600e562fce543c90f67c67b133341bc709152c7da6aedcf9df56cfca94",
+      "company": "Integrated Media Technology Limited",
+      "ticker": "IMTE",
+      "exDate": "2026-12-22",
+      "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ea23f13d22428357c3cd99ad36d7c2fff18da011d8710dd503bbcd0de5742aa72",
+      "company": "Boundless Bio, Inc.",
+      "ticker": "BOLD",
+      "exDate": "2026-12-22",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E7cc7cbe31f88405d45eadf02681a2f675899b5b1441d564140343a027f54fc42",
+      "company": "Interactive Strength Inc.",
+      "ticker": "TRNR",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-22",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E2545898b3b33fadcc7be079f53a598bf574b17e9303d75a05b6f2267a1001b7f",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "ticker": "SXTC",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-25",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E87f0512fa90e98b5d41414fcbd0b2f0ddb044a2bb48bd264c5bba8877bd02390",
+      "company": "ReTo Eco-Solutions, Inc.",
+      "ticker": "RETO",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-50",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E31c9fdd545fe64056b639b1ed2832a8e50889e6b4f66621a540a28948ccea3db",
+      "company": "Lakeside Holding Limited",
+      "ticker": "QNME",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-50",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E02495f3afc1bcb31b3dff3ccc9fb97facf2a1bc9152063ecdc2e79e1dbf7c408",
+      "company": "PowerCompute, Inc.",
+      "ticker": "PWCM",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Efe9e8b816de0d60c42e694d3f50c39cc7ce277393831a616a04751b08739b30c",
+      "company": "The OLB Group, Inc.",
+      "ticker": "OLB",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-25",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E4007f0ab93996fdb72c8d5efdd2d76741337221d6cbe82f67f469b5a154bd5a7",
       "company": "Maris-Tech Ltd.",
       "ticker": "MTEKW",
@@ -176,7 +286,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -187,7 +297,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -202,6 +312,17 @@
       "source": "polygon"
     },
     {
+      "id": "Ecc81e33ce5a63aca06fcc8ab2aea7b30de43630c699f807ef293e4f383fa2e51",
+      "company": "ICZOOM Group Inc.",
+      "ticker": "IZM",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-2",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E216a7f9105a02280ada9025e7bc634da4c2a804c37b8d286107fe808cf5a9fc5",
       "company": "abrdn Physical Precious Metals Basket Shares ETF",
       "ticker": "GLTR",
@@ -213,14 +334,47 @@
       "source": "polygon"
     },
     {
-      "id": "Ea23f13d22428357c3cd99ad36d7c2fff18da011d8710dd503bbcd0de5742aa72",
-      "company": "Boundless Bio, Inc.",
-      "ticker": "BOLD",
+      "id": "E49bfa6647edd47801e322b91e78ae10d957cc18a57407cd97361457d9c7a9a04",
+      "company": "CDT Equity Inc.",
+      "ticker": "CDT",
       "exDate": "2026-12-21",
-      "ratio": "1-for-30",
+      "ratio": "1-for-80",
       "type": "reverse",
       "isETF": false,
-      "isNew": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ebe050f4716d2991549f3ca4f275ad80b3c32a68444a3feff95fc19010dd295bf",
+      "company": "Black Titan Corporation",
+      "ticker": "BTTC",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-11",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E89f165bfbbd01be203ae534eddcdef34c8220e179a2aa4c83e1ff5790983987e",
+      "company": "Basel Medical Group Ltd",
+      "ticker": "BMGL",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Efad59b4dfb9b57f09013abe0d36cead1e3540ce99fcc6133e8c59e47ab1dfb97",
+      "company": "Aptevo Therapeutics Inc.",
+      "ticker": "APVO",
+      "exDate": "2026-12-21",
+      "ratio": "1-for-9",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -242,7 +396,7 @@
       "ratio": "1-for-8",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -268,6 +422,17 @@
       "source": "polygon"
     },
     {
+      "id": "E9a704c01b572999758de61085f578d265ce2d6b5c4d7062e2ce8b3f7b5c7cf59",
+      "company": "Ultra Brands Ltd.",
+      "ticker": "FLLLF",
+      "exDate": "2026-12-18",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E7c167af9a6cc8a2b2c810302605ff9c07527df6cee133ebd0cb0a0e6ab701674",
       "company": "Digital Currency X Technology Inc.",
       "ticker": "DCX",
@@ -286,7 +451,7 @@
       "ratio": "1-for-80",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -768,17 +933,6 @@
       "ticker": "BLNK",
       "exDate": "2026-12-11",
       "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eba7ba85f5281dcdb35a5b01ee83d335795d64e02a44d83e873396d2579b6ce82",
-      "company": "AI Financial Corporation",
-      "ticker": "AIFC",
-      "exDate": "2026-12-10",
-      "ratio": "1-for-40",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
