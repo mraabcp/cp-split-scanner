@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026-12-18T18:32:43.580Z",
-  "totalRecords": 85,
-  "newThisScan": 15,
+  "lastUpdated": "2026-12-21T21:54:44.794Z",
+  "totalRecords": 88,
+  "newThisScan": 10,
   "splits": [
+    {
+      "id": "Ed4577244b17cd09227ffe178a58a661e896ac22868dc7256486c7d12324be3e4",
+      "company": "iQIYI, Inc.",
+      "ticker": "IQ",
+      "exDate": "2027-01-20",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E9f57b0ad51af00daea574418d638e437fd79848568d6f3a7488e470c63185af6",
+      "company": "MoneyHero Limited",
+      "ticker": "MNY",
+      "exDate": "2027-01-15",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E3e8d325090921907b7a0041b1e9773155e82e12135ed8f48c4c4952aef7f951c",
+      "company": "Toyo Suisan Kaisha, Ltd.",
+      "ticker": "TSUKY",
+      "exDate": "2027-01-13",
+      "ratio": "5-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
     {
       "id": "E6824413f3fb799bee9826b3b40ed3ec3c9d66f39b2a05f6361203ea1c834e18a",
       "company": "Iberdrola, S.A.",
@@ -22,7 +55,7 @@
       "ratio": "1-for-40",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -37,6 +70,17 @@
       "source": "polygon"
     },
     {
+      "id": "Ee25cf07f9c7596612455e78434dc3605441b92d6e978ff41b2f0533602c9fe1f",
+      "company": "HORIBA, Ltd.",
+      "ticker": "HRBAY",
+      "exDate": "2027-01-05",
+      "ratio": "2-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E3f8bb28eaf746bbbec9a8905c142d027ea4bc586c5763f9e07685ec0486a20f3",
       "company": "Redwood Trust, Inc.",
       "ticker": "RWT",
@@ -44,7 +88,7 @@
       "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -67,6 +111,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E1ae660dcea0504da2499596e0c883df5a7f34d8b34b77a03f3a0ae4d02995bac",
+      "company": "SES AI Corporation",
+      "ticker": "SES",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -136,6 +191,17 @@
       "source": "polygon"
     },
     {
+      "id": "E504e122fde6b5e7b88e5cc80794e3b1d1a82e3c1eac7613451bec598da54853b",
+      "company": "Werewolf Therapeutics, Inc.",
+      "ticker": "HOWL",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-16",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ef66265c6652a1b7a3283a771d356cdf9ffa54a8243fda004c908b87f150a8406",
       "company": "Faraday Future Intelligent Electric Inc.",
       "ticker": "FFAI",
@@ -169,6 +235,50 @@
       "source": "polygon"
     },
     {
+      "id": "E9d5773bfaa55cc87d57d12661660cebc0b859bc31e35acc30c3affeadec83a14",
+      "company": "Fold Holdings, Inc.",
+      "ticker": "FLD",
+      "exDate": "2026-12-23",
+      "ratio": "1-for-25",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E25e02d25ee66ce41afa0fbc434f0149939e4bdb0ab1ffe0a2a98f56139d67506",
+      "company": "Zhibao Technology Inc.",
+      "ticker": "ZBAO",
+      "exDate": "2026-12-22",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E99a87d830f4f60a01692b99b7ff27271799d2c95174714da4017a1c4139fff78",
+      "company": "Obrascón Huarte Lain, S.A.",
+      "ticker": "OBSJF",
+      "exDate": "2026-12-22",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E2eccb15ed7cf10e4296d6acef583580e5e597c93fc3effc80f2526f18937ea60",
+      "company": "Mustang Energy Corp.",
+      "ticker": "MECPF",
+      "exDate": "2026-12-22",
+      "ratio": "1-for-22",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E01a0bb9a07fca424fe0709acd90331f670a6683f70c9ec6240aec6a346699aaf",
       "company": "Macau Legend Development Limited",
       "ticker": "MALDF",
@@ -198,7 +308,7 @@
       "ratio": "1-for-6",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -220,7 +330,7 @@
       "ratio": "1-for-22",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -231,7 +341,7 @@
       "ratio": "1-for-25",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -242,18 +352,18 @@
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
       "id": "E31c9fdd545fe64056b639b1ed2832a8e50889e6b4f66621a540a28948ccea3db",
-      "company": "Lakeside Holding Limited",
+      "company": "Quanome Technologies, Inc.",
       "ticker": "QNME",
       "exDate": "2026-12-21",
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -264,7 +374,7 @@
       "ratio": "1-for-6",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -275,7 +385,7 @@
       "ratio": "1-for-25",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -319,7 +429,7 @@
       "ratio": "1-for-2",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -341,7 +451,7 @@
       "ratio": "1-for-80",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -352,7 +462,7 @@
       "ratio": "1-for-11",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -363,7 +473,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -374,7 +484,7 @@
       "ratio": "1-for-9",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -429,7 +539,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -544,7 +654,7 @@
     },
     {
       "id": "E902fc2da34949b9258a694613fbcc2f2c505f64f9fffd8493c2f818dbc475ff5",
-      "company": "X3 Holdings Co., Ltd.",
+      "company": "X3 Holdings Co Ltd",
       "ticker": "XTKGF",
       "exDate": "2026-12-15",
       "ratio": "1-for-6",
@@ -588,7 +698,7 @@
     },
     {
       "id": "Ed62c17f903456dbd1884f43c4e052bf9342462206d4870ba5257de4c7c3948d3",
-      "company": "United Energy Corp.",
+      "company": "United Energy Corp",
       "ticker": "UNRG",
       "exDate": "2026-12-15",
       "ratio": "1-for-20",
@@ -665,7 +775,7 @@
     },
     {
       "id": "E94eb7825b360d164ceb4897895cbe191b8ea7cc5d49b3dc7011e21f19d1d56cb",
-      "company": "Promino Nutritional Sciences Inc.",
+      "company": "Promino Nutritional Sciences Inc",
       "ticker": "MUSLF",
       "exDate": "2026-12-15",
       "ratio": "1-for-6",
@@ -698,7 +808,7 @@
     },
     {
       "id": "Ee5e780f4bbf6686fb326cfc0b131b155bf7bb3df91054c38cdf093551673d4fb",
-      "company": "Fulcrum Therapeutics, Inc.",
+      "company": "Fulcrum Therapeutics Inc",
       "ticker": "FULC",
       "exDate": "2026-12-15",
       "ratio": "1-for-30",
@@ -753,7 +863,7 @@
     },
     {
       "id": "E9140ab125fc3c5919ba147105cd1d93cf51806bb5b624e671086c6eff5a7fce5",
-      "company": "Accendra Health, Inc.",
+      "company": "Accendra Health Inc",
       "ticker": "ACCH",
       "exDate": "2026-12-15",
       "ratio": "1-for-30",
@@ -775,7 +885,7 @@
     },
     {
       "id": "E818cf33e1713687fe6ddd51b9924bc7e05cc72b08b2c99191dc93fe82abedba9",
-      "company": "Spark Energy Minerals Inc.",
+      "company": "SPARF",
       "ticker": "SPARF",
       "exDate": "2026-12-14",
       "ratio": "1-for-10",
@@ -786,7 +896,7 @@
     },
     {
       "id": "E5863d0db64b85e762eea2e9a501a714e244d63e1398e814ae206333edd9c04df",
-      "company": "Ruanyun Edai Technology Inc.",
+      "company": "RYET",
       "ticker": "RYET",
       "exDate": "2026-12-14",
       "ratio": "1-for-30",
@@ -808,7 +918,7 @@
     },
     {
       "id": "E9da78e2ce836e225bad58f13f2084d40d3862a0366abf9a79b2ed860b434d853",
-      "company": "Hermès International Société en commandite par actions",
+      "company": "HESAY",
       "ticker": "HESAY",
       "exDate": "2026-12-14",
       "ratio": "5-for-1",
@@ -852,87 +962,10 @@
     },
     {
       "id": "E08f38991d98d84b876cf72b2f7873adcf45bd26c6173b63d993a6a7f21131e15",
-      "company": "Barksdale Resources Corp.",
+      "company": "Barksdale Resources Corp",
       "ticker": "BRKCF",
       "exDate": "2026-12-14",
       "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E74cf94bcc11e9c6e70d088e0a417ab7fbe0b89ba856fea4ecbad35f388005571",
-      "company": "Powermax Minerals Inc.",
-      "ticker": "PWMXF",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7f4b2d0f15e93ff4c67e8a84f23f34e79ae1f70ac3af6cd8a5127f453f3a50f3",
-      "company": "Montego Resources Inc.",
-      "ticker": "MONGF",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed75f3dfa6ca100665b65298858c017f68f025afb21cce247ceb48114908c3d60",
-      "company": "JIADE Limited",
-      "ticker": "JDZG",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E4d016d29b1493af276061266cf0ebd127c240cd86cbb3f1283f41cc5873665be",
-      "company": "Helport AI Limited",
-      "ticker": "HPAI",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ecac2136bdd090fa29d9fb0a0dc177fd034058f8b6226343c0a11e711c29c6ed0",
-      "company": "Cypherpunk Technologies Inc.",
-      "ticker": "CYPH",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef732682d35bdb9f3b41fe31de80df0cfbf80044cad034ad4f61a2b49e92ad561",
-      "company": "Cemtrex, Inc.",
-      "ticker": "CETX",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eb518b6b0af887204148fde3ddf6d611458a446dc56557c7fecf169296c0d5f3f",
-      "company": "Blink Energy Co.",
-      "ticker": "BLNK",
-      "exDate": "2026-12-11",
-      "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
