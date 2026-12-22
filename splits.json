@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-21T21:54:44.794Z",
-  "totalRecords": 88,
-  "newThisScan": 10,
+  "lastUpdated": "2026-12-22T20:06:32.418Z",
+  "totalRecords": 82,
+  "newThisScan": 4,
   "splits": [
     {
       "id": "Ed4577244b17cd09227ffe178a58a661e896ac22868dc7256486c7d12324be3e4",
@@ -11,7 +11,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -22,7 +22,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -33,7 +33,7 @@
       "ratio": "5-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -45,6 +45,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E6bbe992759371eaa17a109b1a48e24eb5ac06968b8eed8e6fb2c1758a753d76a",
+      "company": "Roundhill MSTR WeeklyPay ETF",
+      "ticker": "MSTW",
+      "exDate": "2027-01-07",
+      "ratio": "1-for-25",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -77,7 +88,7 @@
       "ratio": "2-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -121,7 +132,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -155,6 +166,28 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ea2de5c1c234ff17c6c8a7c39513add99850b6b5621046d9f1891045195dbc0a8",
+      "company": "Kelly Partners Group Holdings Limited",
+      "ticker": "KPGHF",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-3",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ebff4f15b39e33c225651a3d5b7d83842f0e3f5afd9803aa124556da8eb2344a0",
+      "company": "KPGH",
+      "ticker": "KPGH",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-3",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -198,7 +231,7 @@
       "ratio": "1-for-16",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -235,6 +268,17 @@
       "source": "polygon"
     },
     {
+      "id": "E0bbb6e1393e88b833ed8d2b23d8d93f2b8f708ee3b9d48b6efab3bec7a9ed08a",
+      "company": "22nd Century Group, Inc.",
+      "ticker": "XXII",
+      "exDate": "2026-12-23",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E9d5773bfaa55cc87d57d12661660cebc0b859bc31e35acc30c3affeadec83a14",
       "company": "Fold Holdings, Inc.",
       "ticker": "FLD",
@@ -242,7 +286,7 @@
       "ratio": "1-for-25",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -253,7 +297,7 @@
       "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -264,7 +308,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -275,7 +319,7 @@
       "ratio": "1-for-22",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -313,7 +357,7 @@
     },
     {
       "id": "Ea23f13d22428357c3cd99ad36d7c2fff18da011d8710dd503bbcd0de5742aa72",
-      "company": "Boundless Bio, Inc.",
+      "company": "Serapha Bio, Inc.",
       "ticker": "BOLD",
       "exDate": "2026-12-22",
       "ratio": "1-for-30",
@@ -559,17 +603,6 @@
       "ticker": "COOT",
       "exDate": "2026-12-18",
       "ratio": "1-for-80",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E2fc2970e13ce45614a783f6877d181bd5bc6025ab2f17e6beff6c2934529f5bd",
-      "company": "BlueFlare, Inc.",
-      "ticker": "BFLR",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-100",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
@@ -841,12 +874,12 @@
     },
     {
       "id": "Eab4c41c98578bc16944a7e6efad683cd3311339fb0544056db7dd1bc9517dc23",
-      "company": "Tradr 2X Long ACHR Daily ETF",
+      "company": "ARCX",
       "ticker": "ARCX",
       "exDate": "2026-12-15",
       "ratio": "1-for-4",
       "type": "reverse",
-      "isETF": true,
+      "isETF": false,
       "isNew": false,
       "source": "polygon"
     },
@@ -867,105 +900,6 @@
       "ticker": "ACCH",
       "exDate": "2026-12-15",
       "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E784ef8655eeb485b72c76b7d96d7e33a6dd74547e786e66a47bbb533e5ad3c86",
-      "company": "Zhongchao Inc.",
-      "ticker": "ZCMD",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-83",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E818cf33e1713687fe6ddd51b9924bc7e05cc72b08b2c99191dc93fe82abedba9",
-      "company": "SPARF",
-      "ticker": "SPARF",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5863d0db64b85e762eea2e9a501a714e244d63e1398e814ae206333edd9c04df",
-      "company": "RYET",
-      "ticker": "RYET",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E08a55aa6332b52b5109d1f6e6a69491dd6371ebdc208c9a3ca7c0447150da496",
-      "company": "Processa Pharmaceuticals, Inc.",
-      "ticker": "PCSA",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-9",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9da78e2ce836e225bad58f13f2084d40d3862a0366abf9a79b2ed860b434d853",
-      "company": "HESAY",
-      "ticker": "HESAY",
-      "exDate": "2026-12-14",
-      "ratio": "5-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Efa2e8e398567d13022026b6a9b438e52c1f9d36de9b73b42ae7a11c6e7b41092",
-      "company": "Gamehaus Holdings Inc.",
-      "ticker": "GMHS",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E16069d7e14f378a7208d91b93f843cae4ae3504fbb58c4db0937928c684b2e86",
-      "company": "Diginex Limited",
-      "ticker": "DGNX",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ec2233592d7af2cdb4e4529484f68e39f81a89da6b7e36926d9aba03267293ead",
-      "company": "Cenntro Inc.",
-      "ticker": "CENN",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E08f38991d98d84b876cf72b2f7873adcf45bd26c6173b63d993a6a7f21131e15",
-      "company": "Barksdale Resources Corp",
-      "ticker": "BRKCF",
-      "exDate": "2026-12-14",
-      "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
