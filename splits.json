@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-22T20:06:32.418Z",
-  "totalRecords": 82,
-  "newThisScan": 4,
+  "lastUpdated": "2026-12-23T19:45:16.919Z",
+  "totalRecords": 71,
+  "newThisScan": 9,
   "splits": [
     {
       "id": "Ed4577244b17cd09227ffe178a58a661e896ac22868dc7256486c7d12324be3e4",
@@ -12,6 +12,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E3d4a4143b3c3502fdeeb2f7a554ca02b51897c64d278c8a8519cab6fe4235c04",
+      "company": "Purple Biotech Ltd",
+      "ticker": "PPBT",
+      "exDate": "2027-01-15",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -55,7 +66,7 @@
       "ratio": "1-for-25",
       "type": "reverse",
       "isETF": true,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -100,6 +111,28 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E2f5facdde2cb22de5fb335c8d0ac9d50108638c3afb68c2c8e99dfe8238a5b7a",
+      "company": "Volatility Shares Trust XRP ETF",
+      "ticker": "XRPI",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E60819f63f51d553d8c1a20e50db4045d561e2c8aea1a9c501950761e9a9a8c68",
+      "company": "Volatility Shares Trust - 2x Sui ETF",
+      "ticker": "SUIL",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -176,7 +209,7 @@
       "ratio": "1-for-3",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -187,7 +220,7 @@
       "ratio": "1-for-3",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -246,6 +279,39 @@
       "source": "polygon"
     },
     {
+      "id": "E2d7f8e54a3947915eb71cf6842455433525fe3cb7303f893942c4f865951d841",
+      "company": "2x Cardano ETF",
+      "ticker": "CRDX",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E98b27dbd4bc64e04a2fb7781e23a30871c9a513ecdbf32f523cc0ac5a823aa39",
+      "company": "Boxlight Corporation",
+      "ticker": "BOXL",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-12",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E375ca528a93fd5dda21f0f685d9a337cf831199c0267764147c0add71d46c056",
+      "company": "Volatility Shares Trust - 2x Avalanche ETF",
+      "ticker": "AVAZ",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ef11bd0e66f4d9fb4b91a545f042fd89bcf6a6d31592312410657a3de32c12aa9",
       "company": "Youlife Group Inc.",
       "ticker": "YOUL",
@@ -254,6 +320,39 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ef326fe4ba0213d6c916e6e9cc42d4bb72e37a0661666193308306d6bd43751ad",
+      "company": "Trident Digital Tech Holdings Ltd",
+      "ticker": "TDTH",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-100",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E906f4c3043b9d5ae34c81ab92c4c11176e74e1197e91d110bb55b72a16409501",
+      "company": "Enlivex Ltd.",
+      "ticker": "ENLV",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ee770047b66a42118d5aa4672300e02dae45eaca85ba07459e0e4360e9c14be2b",
+      "company": "Dynamic Aerospace Systems Corporation",
+      "ticker": "BRQL",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-125",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -275,7 +374,18 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E87f6619634c51d076db3a57a894f4c2fcc7d61212c6636d454c5fbb61d593a23",
+      "company": "Defiance Daily Target 2X Long IREN ETF",
+      "ticker": "IRE",
+      "exDate": "2026-12-23",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -330,17 +440,6 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E87f6619634c51d076db3a57a894f4c2fcc7d61212c6636d454c5fbb61d593a23",
-      "company": "Defiance Daily Target 2X Long IREN ETF",
-      "ticker": "IRE",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": true,
       "isNew": false,
       "source": "polygon"
     },
@@ -401,7 +500,7 @@
     },
     {
       "id": "E31c9fdd545fe64056b639b1ed2832a8e50889e6b4f66621a540a28948ccea3db",
-      "company": "Quanome Technologies, Inc.",
+      "company": "Lakeside Holding Limited",
       "ticker": "QNME",
       "exDate": "2026-12-21",
       "ratio": "1-for-50",
@@ -621,7 +720,7 @@
     },
     {
       "id": "E75524b8060531f9964d087c4bfdaba55cf488253a53532192a3d0a3cb107c4d3",
-      "company": "Tokenwell Platforms Inc.",
+      "company": "Tokenwell Platforms Inc",
       "ticker": "TWELF",
       "exDate": "2026-12-17",
       "ratio": "1-for-12",
@@ -643,7 +742,7 @@
     },
     {
       "id": "E1af50f7ac386a09a093166ec63e0fde79d8d5787ece307e97c3c3e377b87bf99",
-      "company": "Metalex Ventures Ltd.",
+      "company": "Metalex Ventures Ltd",
       "ticker": "MXTLF",
       "exDate": "2026-12-17",
       "ratio": "1-for-10",
@@ -680,226 +779,6 @@
       "ticker": "PHLCX",
       "exDate": "2026-12-16",
       "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E902fc2da34949b9258a694613fbcc2f2c505f64f9fffd8493c2f818dbc475ff5",
-      "company": "X3 Holdings Co Ltd",
-      "ticker": "XTKGF",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed3e04f2b8d969c814bcdda322bca8d0922658b5b605c96d42f69cf5ef18ea4bb",
-      "company": "Tradr 2X Long WULF Daily ETF",
-      "ticker": "WULX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9394ea7723b83a35765e7e329695b6edd7e43e365cd0ab4ce4393ae182675d9e",
-      "company": "Tradr 2X Long WDC Daily ETF",
-      "ticker": "WDCX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E6cef4dc2fbdeaf7655530daebfc8a3d3e2e0ee4e8e1d792de82082de783301c4",
-      "company": "Tradr 2X Long UPST Daily ETF",
-      "ticker": "UPSX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ed62c17f903456dbd1884f43c4e052bf9342462206d4870ba5257de4c7c3948d3",
-      "company": "United Energy Corp",
-      "ticker": "UNRG",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E475e8bb7c7def36b5f08166841f51479367291d2e4a1f031e5e580d55dc409ba",
-      "company": "Tradr 2X Long RMBS Daily ETF",
-      "ticker": "RMBX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E65f592d9802ea98eb82eafbf51a8852260cf8fb1ff495bc2a8d7ff4d0ac1b3f7",
-      "company": "Tradr 2X Long QBTS Daily ETF",
-      "ticker": "QBTX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef72d0b083ec35364240f3f3f9ca0c2a8ab70f748da3ba9375b5b869dff57f98d",
-      "company": "Tradr 2X Long PATH Daily ETF",
-      "ticker": "PATX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9422e12e479d36f03e8d4c6472c68cfd95c36fdb0b1e4489c5dded2d82f40a73",
-      "company": "Tradr 2X Long ONDS Daily ETF",
-      "ticker": "ONDU",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E244148cc337b6643f41e9949e86d34742c52dd532e59f0e957785ca92f3279d9",
-      "company": "Tradr 2X Long NVTS Daily ETF",
-      "ticker": "NVTX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E79960dbe54d5e38cee11279fd7f84597af1736f2b75b88b6ed6f54e9649d2d40",
-      "company": "Tradr 2X Long NBIS Daily ETF",
-      "ticker": "NEBX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E94eb7825b360d164ceb4897895cbe191b8ea7cc5d49b3dc7011e21f19d1d56cb",
-      "company": "Promino Nutritional Sciences Inc",
-      "ticker": "MUSLF",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E12914aa4fd8d6ba69d0b3e8b5588576cf211433b284d49a10034f0361c2322bc",
-      "company": "Tradr 2X Long LWLG Daily ETF",
-      "ticker": "LWLX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E2b9e29d42f0792081cbc735867f85e3d13ea9e17de1461fbaf0f3fe73d69ba45",
-      "company": "IGC Pharma, Inc.",
-      "ticker": "IGC",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ee5e780f4bbf6686fb326cfc0b131b155bf7bb3df91054c38cdf093551673d4fb",
-      "company": "Fulcrum Therapeutics Inc",
-      "ticker": "FULC",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E33ab0f65ed560846aa992a69e339375d021c75466d6d76ee95963dea436e4cc8",
-      "company": "Tradr 2X Long COHR Daily ETF",
-      "ticker": "COHX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7f9d3bdd1c5f68f94eff71622b66f3d9cde6ad352e4628dd8c7577182c628a31",
-      "company": "Blue Gold Limited",
-      "ticker": "BGL",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-20",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eab4c41c98578bc16944a7e6efad683cd3311339fb0544056db7dd1bc9517dc23",
-      "company": "ARCX",
-      "ticker": "ARCX",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ea9942a8a018f29ddd5968b82a4951ddcce2fc668ff42852a9382f399199cd8cc",
-      "company": "ACH",
-      "ticker": "ACH",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9140ab125fc3c5919ba147105cd1d93cf51806bb5b624e671086c6eff5a7fce5",
-      "company": "Accendra Health Inc",
-      "ticker": "ACCH",
-      "exDate": "2026-12-15",
-      "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
