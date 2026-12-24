@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T19:45:16.919Z",
-  "totalRecords": 71,
-  "newThisScan": 9,
+  "lastUpdated": "2026-12-24T19:44:07.721Z",
+  "totalRecords": 82,
+  "newThisScan": 13,
   "splits": [
     {
       "id": "Ed4577244b17cd09227ffe178a58a661e896ac22868dc7256486c7d12324be3e4",
@@ -22,7 +22,7 @@
       "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -56,6 +56,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E428e6831d50abf1b43f3e7070c8a5d12c0e86abe63b403b98e280f836e46ab4a",
+      "company": "AMTD Digital Inc.",
+      "ticker": "HKD",
+      "exDate": "2027-01-12",
+      "ratio": "1-for-200",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -121,7 +132,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": true,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -132,7 +143,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": true,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -191,6 +202,17 @@
       "source": "polygon"
     },
     {
+      "id": "E96760531927ac4117570664436b90ea14c713a1adb3bd41a41bc367a80c74717",
+      "company": "MIRA Pharmaceuticals, Inc.",
+      "ticker": "MIRA",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-60",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Eeb92be9f8d351d7649079120f89ba7f452e598241d4e4859b9881c0980740813",
       "company": "MEC Company Ltd.",
       "ticker": "MECGF",
@@ -199,6 +221,17 @@
       "type": "forward",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E9c8f8dfd149dcd316ea1b4274a344926b0467907ce36379c037e9530f32d51e5",
+      "company": "Pasithea Therapeutics Corp.",
+      "ticker": "KTTA",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -221,6 +254,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E38222efb6002d7b53245aaa1feb3ca39a2b6bf6a0a2f013249a3f0fdcfccf404",
+      "company": "707 Cayman Holdings Limited",
+      "ticker": "JEM",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -279,6 +323,17 @@
       "source": "polygon"
     },
     {
+      "id": "E886d1442b20070f58c24d94aff2b612ae392944e8d07fad0f41cb838e0896008",
+      "company": "Fangdd Network Group Ltd.",
+      "ticker": "DUO",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E2d7f8e54a3947915eb71cf6842455433525fe3cb7303f893942c4f865951d841",
       "company": "2x Cardano ETF",
       "ticker": "CRDX",
@@ -286,7 +341,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": true,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -297,7 +352,7 @@
       "ratio": "1-for-12",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -308,6 +363,17 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": true,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E148647575573f3480fde1fada78ae914e46e1117eb848d1007bb1c98c836089f",
+      "company": "20/20 Biolabs, Inc.",
+      "ticker": "AIDX",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
       "isNew": true,
       "source": "polygon"
     },
@@ -323,11 +389,77 @@
       "source": "polygon"
     },
     {
+      "id": "E1e5541d27d705989224ce552301b7b17b75e561e23296a83cdbeadedf5635b8d",
+      "company": "Vistagen Therapeutics, Inc.",
+      "ticker": "VTGN",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-30",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ea159ced9f9e0d015e45cc8bc3040211f6cd4d65f41b366a68ea332c76c3d6573",
+      "company": "Traws Pharma, Inc.",
+      "ticker": "TRAW",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ef326fe4ba0213d6c916e6e9cc42d4bb72e37a0661666193308306d6bd43751ad",
       "company": "Trident Digital Tech Holdings Ltd",
       "ticker": "TDTH",
       "exDate": "2026-12-28",
       "ratio": "1-for-100",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Eae624121ed96293c1c59b24dfb0273e5805b1d202d32a775cfe2d3b504c6fe0c",
+      "company": "TScan Therapeutics, Inc.",
+      "ticker": "TCRX",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-50",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E113393625208f9896203b0f21c548efeee9218325c7d024b1dec70edb3291115",
+      "company": "Stratum Holdings Corp.",
+      "ticker": "SRTM",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E98d70ce11c74307d75c2a432dbc26f1c72768ab8243b240ca2a1a93072054b9f",
+      "company": "Pulmatrix, Inc.",
+      "ticker": "PULM",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-8",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ef5f426d37bb5d7aa2e5d20e06b8f1e68f3df66ee7550c30925cd49309d49d2f8",
+      "company": "NewGen Global Limited",
+      "ticker": "NIVF",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-200",
       "type": "reverse",
       "isETF": false,
       "isNew": true,
@@ -341,7 +473,7 @@
       "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -352,18 +484,18 @@
       "ratio": "1-for-125",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
-      "id": "E323f5868093f8aa120b8b79e15a19d353a65e638b042ba32f1a3b86e40c5cf65",
-      "company": "Jianzhi Education Technology Group Company Limited",
-      "ticker": "JZ",
-      "exDate": "2026-12-24",
-      "ratio": "1-for-15",
+      "id": "E727120eee287b01559cd153385b65e38523af5af67d55ecc7770a0c8a8ea6e2f",
+      "company": "Advasa Holdings, Inc.",
+      "ticker": "ADBT",
+      "exDate": "2026-12-28",
+      "ratio": "1-for-100",
       "type": "reverse",
       "isETF": false,
-      "isNew": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -676,7 +808,7 @@
     },
     {
       "id": "E9a704c01b572999758de61085f578d265ce2d6b5c4d7062e2ce8b3f7b5c7cf59",
-      "company": "Ultra Brands Ltd.",
+      "company": "Ultra Brands Ltd",
       "ticker": "FLLLF",
       "exDate": "2026-12-18",
       "ratio": "1-for-10",
@@ -768,17 +900,6 @@
       "ticker": "DPU",
       "exDate": "2026-12-17",
       "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5a5de7bf2256d3ba9f80ddb860f9e0f7e73845118459738aeebfa0114364b9f3",
-      "company": "PGIM Jennison Health Sciences C",
-      "ticker": "PHLCX",
-      "exDate": "2026-12-16",
-      "ratio": "1-for-4",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
