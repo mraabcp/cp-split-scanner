@@ -1,8 +1,19 @@
 {
-  "lastUpdated": "2026-12-24T19:44:07.721Z",
-  "totalRecords": 82,
-  "newThisScan": 13,
+  "lastUpdated": "2026-12-25T19:30:29.104Z",
+  "totalRecords": 79,
+  "newThisScan": 2,
   "splits": [
+    {
+      "id": "E964cb9e59ed2d7165dfb643cd6346c98ccc4ba62dbf6ddbc859e3155271d433c",
+      "company": "Golden Sun Technology Group Limited",
+      "ticker": "GSUN",
+      "exDate": "2027-01-21",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
     {
       "id": "Ed4577244b17cd09227ffe178a58a661e896ac22868dc7256486c7d12324be3e4",
       "company": "iQIYI, Inc.",
@@ -66,7 +77,7 @@
       "ratio": "1-for-200",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -122,6 +133,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E495dbb178703712111d2c1f9d6302eb33184145b35ee8448ca1cf7a6d4da60ab",
+      "company": "Wheeler Real Estate Investment Trust, Inc.",
+      "ticker": "WHLR",
+      "exDate": "2026-12-31",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -209,7 +231,7 @@
       "ratio": "1-for-60",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -231,7 +253,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -264,7 +286,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -330,7 +352,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -374,7 +396,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -396,7 +418,7 @@
       "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -407,7 +429,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -429,7 +451,7 @@
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -440,7 +462,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -451,7 +473,7 @@
       "ratio": "1-for-8",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -462,7 +484,7 @@
       "ratio": "1-for-200",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -495,7 +517,7 @@
       "ratio": "1-for-100",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -844,61 +866,6 @@
       "company": "Autozi Internet Technology (Global) Ltd.",
       "ticker": "AZI",
       "exDate": "2026-12-18",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E75524b8060531f9964d087c4bfdaba55cf488253a53532192a3d0a3cb107c4d3",
-      "company": "Tokenwell Platforms Inc",
-      "ticker": "TWELF",
-      "exDate": "2026-12-17",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eefa778130e1542468f5e63e38daeae7b26fdf56f7d84069437ca6635ea3c8a99",
-      "company": "Powell Max Limited",
-      "ticker": "PMAX",
-      "exDate": "2026-12-17",
-      "ratio": "1-for-4",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E1af50f7ac386a09a093166ec63e0fde79d8d5787ece307e97c3c3e377b87bf99",
-      "company": "Metalex Ventures Ltd",
-      "ticker": "MXTLF",
-      "exDate": "2026-12-17",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E27d645270332bbed51f53580c5add1d948456592076eb54521b7d7bd955f447d",
-      "company": "Magic Empire Global Limited",
-      "ticker": "MEGL",
-      "exDate": "2026-12-17",
-      "ratio": "1-for-100",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E4c84919eed4e7b2a5fba9c89beb685e27c5dda904e6556ec3bffb6917a9d05af",
-      "company": "DB Commodity Long ETN",
-      "ticker": "DPU",
-      "exDate": "2026-12-17",
       "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
