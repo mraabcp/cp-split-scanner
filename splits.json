@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-25T19:30:29.104Z",
-  "totalRecords": 79,
-  "newThisScan": 2,
+  "lastUpdated": "2026-12-28T23:36:07.625Z",
+  "totalRecords": 77,
+  "newThisScan": 6,
   "splits": [
     {
       "id": "E964cb9e59ed2d7165dfb643cd6346c98ccc4ba62dbf6ddbc859e3155271d433c",
@@ -11,7 +11,7 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -81,6 +81,17 @@
       "source": "polygon"
     },
     {
+      "id": "E533f5dfa5214d6d7709bd757fecf2037631a09d1ff50c24fa4626709511f34db",
+      "company": "Chegg, Inc.",
+      "ticker": "CHGG",
+      "exDate": "2027-01-08",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E6bbe992759371eaa17a109b1a48e24eb5ac06968b8eed8e6fb2c1758a753d76a",
       "company": "Roundhill MSTR WeeklyPay ETF",
       "ticker": "MSTW",
@@ -125,6 +136,17 @@
       "source": "polygon"
     },
     {
+      "id": "Efba4aae7e90796302d42eb4186c16897bcfd6365965d52cc4949ce9da314ab2f",
+      "company": "Surf Air Mobility Inc.",
+      "ticker": "SRFM",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E3f8bb28eaf746bbbec9a8905c142d027ea4bc586c5763f9e07685ec0486a20f3",
       "company": "Redwood Trust, Inc.",
       "ticker": "RWT",
@@ -141,6 +163,28 @@
       "ticker": "WHLR",
       "exDate": "2026-12-31",
       "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ee484043b5144892ba76faeeb88c227b4c93e5128bae5924fb7708642d643ea5d",
+      "company": "Ohmyswift Limited",
+      "ticker": "OMSW",
+      "exDate": "2026-12-31",
+      "ratio": "1-for-40",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "Ee0bea3428746154ce29469eaba6bac662bb6f89419744c82a60d1295fdcbce1e",
+      "company": "SL Science Holding Limited",
+      "ticker": "SLBT",
+      "exDate": "2026-12-30",
+      "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
       "isNew": true,
@@ -199,6 +243,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E7387cb4989fbd9e97e5151ab9439fb590d4e633785e9cab83f72393acdaf4d7f",
+      "company": "Sports Entertainment Gaming Global Corporation",
+      "ticker": "SEGG",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -345,6 +400,17 @@
       "source": "polygon"
     },
     {
+      "id": "Eee7f467ef5dac5c35358f1b8fc343f49a5a93716b9ea5a486aae2ab86f0f3653",
+      "company": "Euro Manganese Inc.",
+      "ticker": "EUMNF",
+      "exDate": "2026-12-29",
+      "ratio": "1-for-2",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "E886d1442b20070f58c24d94aff2b612ae392944e8d07fad0f41cb838e0896008",
       "company": "Fangdd Network Group Ltd.",
       "ticker": "DUO",
@@ -466,22 +532,22 @@
       "source": "polygon"
     },
     {
-      "id": "E98d70ce11c74307d75c2a432dbc26f1c72768ab8243b240ca2a1a93072054b9f",
-      "company": "Pulmatrix, Inc.",
-      "ticker": "PULM",
+      "id": "Ef5f426d37bb5d7aa2e5d20e06b8f1e68f3df66ee7550c30925cd49309d49d2f8",
+      "company": "NewGen Global Limited",
+      "ticker": "NIVF",
       "exDate": "2026-12-28",
-      "ratio": "1-for-8",
+      "ratio": "1-for-200",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
       "source": "polygon"
     },
     {
-      "id": "Ef5f426d37bb5d7aa2e5d20e06b8f1e68f3df66ee7550c30925cd49309d49d2f8",
-      "company": "NewGen Global Limited",
-      "ticker": "NIVF",
+      "id": "E98d70ce11c74307d75c2a432dbc26f1c72768ab8243b240ca2a1a93072054b9f",
+      "company": "Pulmatrix, Inc.",
+      "ticker": "MTXL",
       "exDate": "2026-12-28",
-      "ratio": "1-for-200",
+      "ratio": "1-for-8",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
@@ -500,8 +566,8 @@
     },
     {
       "id": "Ee770047b66a42118d5aa4672300e02dae45eaca85ba07459e0e4360e9c14be2b",
-      "company": "Dynamic Aerospace Systems Corporation",
-      "ticker": "BRQL",
+      "company": "BRQLD",
+      "ticker": "BRQLD",
       "exDate": "2026-12-28",
       "ratio": "1-for-125",
       "type": "reverse",
@@ -566,7 +632,7 @@
     },
     {
       "id": "E99a87d830f4f60a01692b99b7ff27271799d2c95174714da4017a1c4139fff78",
-      "company": "Obrascón Huarte Lain, S.A.",
+      "company": "Obrascon Huarte Lain SA",
       "ticker": "OBSJF",
       "exDate": "2026-12-22",
       "ratio": "1-for-10",
@@ -577,7 +643,7 @@
     },
     {
       "id": "E2eccb15ed7cf10e4296d6acef583580e5e597c93fc3effc80f2526f18937ea60",
-      "company": "Mustang Energy Corp.",
+      "company": "Mustang Energy Corp",
       "ticker": "MECPF",
       "exDate": "2026-12-22",
       "ratio": "1-for-22",
@@ -588,7 +654,7 @@
     },
     {
       "id": "E01a0bb9a07fca424fe0709acd90331f670a6683f70c9ec6240aec6a346699aaf",
-      "company": "Macau Legend Development Limited",
+      "company": "Macau Legend Development Ltd",
       "ticker": "MALDF",
       "exDate": "2026-12-22",
       "ratio": "1-for-10",
@@ -610,7 +676,7 @@
     },
     {
       "id": "Ea23f13d22428357c3cd99ad36d7c2fff18da011d8710dd503bbcd0de5742aa72",
-      "company": "Serapha Bio, Inc.",
+      "company": "Boundless Bio Inc",
       "ticker": "BOLD",
       "exDate": "2026-12-22",
       "ratio": "1-for-30",
@@ -779,94 +845,6 @@
       "ticker": "APVO",
       "exDate": "2026-12-21",
       "ratio": "1-for-9",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E11e1f7bb60505d5c0e4f485963e7bee7ae249307daaab63e800a44d07dbaacf6",
-      "company": "PTL Limited",
-      "ticker": "ZYN",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-12",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eebd6e631a0267a4a36d51e486ea0f97dbffafceef3837431eddbe938ebfefa68",
-      "company": "Zeta Network Group",
-      "ticker": "ZNB",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-8",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Efb7525aae3871c979778a99d0295bf1e7c73409325c2702e97479842fa3dccc6",
-      "company": "WF Holding Limited",
-      "ticker": "WFF",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ef2816c17afbeda5dbb4c6931646047ab9c57022f78d1f91045edeb8f3cf81577",
-      "company": "PRWDF",
-      "ticker": "PRWDF",
-      "exDate": "2026-12-18",
-      "ratio": "5-for-1",
-      "type": "forward",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9a704c01b572999758de61085f578d265ce2d6b5c4d7062e2ce8b3f7b5c7cf59",
-      "company": "Ultra Brands Ltd",
-      "ticker": "FLLLF",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7c167af9a6cc8a2b2c810302605ff9c07527df6cee133ebd0cb0a0e6ab701674",
-      "company": "Digital Currency X Technology Inc.",
-      "ticker": "DCX",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-5",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E63c623066caa7f59815c8fcb1172b1ed5657712f93ca919eed38ddd23ff141bb",
-      "company": "Australian Oilseeds Holdings Limited",
-      "ticker": "COOT",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-80",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ecd02e921ede57c77f6407e8b1474befb1d733c633539a0ab38c3b28315ac800a",
-      "company": "Autozi Internet Technology (Global) Ltd.",
-      "ticker": "AZI",
-      "exDate": "2026-12-18",
-      "ratio": "1-for-50",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
