@@ -1,8 +1,41 @@
 {
-  "lastUpdated": "2026-12-28T23:36:07.625Z",
-  "totalRecords": 77,
-  "newThisScan": 6,
+  "lastUpdated": "2026-12-29T21:00:29.039Z",
+  "totalRecords": 71,
+  "newThisScan": 9,
   "splits": [
+    {
+      "id": "E8494e3142f3e11377676dccb819426490e6170485f36326ec3878a07b5b5fd86",
+      "company": "Direxion Daily SK Hynix Bull 2X ETF",
+      "ticker": "SKHL",
+      "exDate": "2027-01-28",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E75f5cc6a6c6424dfb60adb255718a0c4f4ea5771b2b7d33792fb21d79b256c44",
+      "company": "L'Oréal S.A.",
+      "ticker": "LRLCY",
+      "exDate": "2027-01-28",
+      "ratio": "5-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E10d5418a07fc3bb0c15375d168276a0a1ca72434ab088b04d9b16726097c5dd5",
+      "company": "Direxion Daily COIN Bull 2X ETF",
+      "ticker": "CONX",
+      "exDate": "2027-01-28",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": true,
+      "isNew": true,
+      "source": "polygon"
+    },
     {
       "id": "E964cb9e59ed2d7165dfb643cd6346c98ccc4ba62dbf6ddbc859e3155271d433c",
       "company": "Golden Sun Technology Group Limited",
@@ -12,6 +45,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E3a6b5b4fb361d1f8223a8484c38579b527dd3157dc47dedcd2c937351398c641",
+      "company": "Jinxin Technology Holding Company",
+      "ticker": "NAMI",
+      "exDate": "2027-01-20",
+      "ratio": "1-for-5",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -88,7 +132,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -103,23 +147,23 @@
       "source": "polygon"
     },
     {
+      "id": "Eebfec70474a8d4caf1ba0777d4097e69067f893250ffe0816aff9ce867810c6a",
+      "company": "Hitachi Construction Machinery Co., Ltd.",
+      "ticker": "HTCMY",
+      "exDate": "2027-01-06",
+      "ratio": "3-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
       "id": "Eac66855443dd869f70d76346c80b51d079dfe3bb2b1bec485dbcedb97fa6295d",
       "company": "Biodexa Pharmaceuticals Plc",
       "ticker": "BDRX",
       "exDate": "2027-01-06",
       "ratio": "1-for-40",
       "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Eebfec70474a8d4caf1ba0777d4097e69067f893250ffe0816aff9ce867810c6a",
-      "company": "Hitachi Construction Machinery Co., Ltd.",
-      "ticker": "HTCMY",
-      "exDate": "2027-01-05",
-      "ratio": "3-for-1",
-      "type": "forward",
       "isETF": false,
       "isNew": false,
       "source": "polygon"
@@ -143,7 +187,7 @@
       "ratio": "1-for-6",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -155,6 +199,17 @@
       "type": "reverse",
       "isETF": false,
       "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ee95fbaa5b0d8d29cdfe8f7d5a806efffb41ccdaf855a5cc3376b24e7c23fb17e",
+      "company": "Mizrahi Tefahot Bank Ltd.",
+      "ticker": "MZTFF",
+      "exDate": "2027-01-04",
+      "ratio": "5-for-1",
+      "type": "forward",
+      "isETF": false,
+      "isNew": true,
       "source": "polygon"
     },
     {
@@ -176,6 +231,17 @@
       "ratio": "1-for-40",
       "type": "reverse",
       "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E7a584dd03bf3fcda01e33d4050af0ade031ccc0ddd757f5ca7ea509bacbc802d",
+      "company": "Lanvin Group Holdings Limited",
+      "ticker": "LANV",
+      "exDate": "2026-12-31",
+      "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
       "isNew": true,
       "source": "polygon"
     },
@@ -185,6 +251,39 @@
       "ticker": "SLBT",
       "exDate": "2026-12-30",
       "ratio": "1-for-20",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "Ef4bb7a0b990f70e33a262170775d892883774ce22815efa840aaac27cdc28dc7",
+      "company": "RenX Enterprises Corp.",
+      "ticker": "RENX",
+      "exDate": "2026-12-30",
+      "ratio": "1-for-6",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E64ea63c2a81adce51b092d36ac273bb5eb762e4e1ba70b24ef9ca6786003eab8",
+      "company": "Oncolytics Biotech Inc.",
+      "ticker": "ONCY",
+      "exDate": "2026-12-30",
+      "ratio": "1-for-40",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E646e31c4e57a33a51fd3c896683a9fd290f13b6366794423da271c874a1755e1",
+      "company": "Lion Group Holding Ltd.",
+      "ticker": "LGHL",
+      "exDate": "2026-12-30",
+      "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
       "isNew": true,
@@ -253,7 +352,7 @@
       "ratio": "1-for-6",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -407,7 +506,7 @@
       "ratio": "1-for-2",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -544,7 +643,7 @@
     },
     {
       "id": "E98d70ce11c74307d75c2a432dbc26f1c72768ab8243b240ca2a1a93072054b9f",
-      "company": "Pulmatrix, Inc.",
+      "company": "Eos SENOLYTIX, Inc.",
       "ticker": "MTXL",
       "exDate": "2026-12-28",
       "ratio": "1-for-8",
@@ -566,7 +665,7 @@
     },
     {
       "id": "Ee770047b66a42118d5aa4672300e02dae45eaca85ba07459e0e4360e9c14be2b",
-      "company": "BRQLD",
+      "company": "Dynamic Aerospace Systems Corporation",
       "ticker": "BRQLD",
       "exDate": "2026-12-28",
       "ratio": "1-for-125",
@@ -680,171 +779,6 @@
       "ticker": "BOLD",
       "exDate": "2026-12-22",
       "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E7cc7cbe31f88405d45eadf02681a2f675899b5b1441d564140343a027f54fc42",
-      "company": "Interactive Strength Inc.",
-      "ticker": "TRNR",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-22",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E2545898b3b33fadcc7be079f53a598bf574b17e9303d75a05b6f2267a1001b7f",
-      "company": "China SXT Pharmaceuticals, Inc.",
-      "ticker": "SXTC",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E87f0512fa90e98b5d41414fcbd0b2f0ddb044a2bb48bd264c5bba8877bd02390",
-      "company": "ReTo Eco-Solutions, Inc.",
-      "ticker": "RETO",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E31c9fdd545fe64056b639b1ed2832a8e50889e6b4f66621a540a28948ccea3db",
-      "company": "Lakeside Holding Limited",
-      "ticker": "QNME",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-50",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E02495f3afc1bcb31b3dff3ccc9fb97facf2a1bc9152063ecdc2e79e1dbf7c408",
-      "company": "PowerCompute, Inc.",
-      "ticker": "PWCM",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Efe9e8b816de0d60c42e694d3f50c39cc7ce277393831a616a04751b08739b30c",
-      "company": "The OLB Group, Inc.",
-      "ticker": "OLB",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E4007f0ab93996fdb72c8d5efdd2d76741337221d6cbe82f67f469b5a154bd5a7",
-      "company": "Maris-Tech Ltd.",
-      "ticker": "MTEKW",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-15",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E00cf24e0806eab3132ed837d76458a65d64ad310464ba9968fdbf6bf7425ce40",
-      "company": "Maris-Tech Ltd.",
-      "ticker": "MTEK",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-15",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E5bde4e95c91eca6cab1bad93993075c29d0a18d80aeadb6cde75be094eb503f1",
-      "company": "Kairos Pharma, Ltd.",
-      "ticker": "KAPA",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ecc81e33ce5a63aca06fcc8ab2aea7b30de43630c699f807ef293e4f383fa2e51",
-      "company": "ICZOOM Group Inc.",
-      "ticker": "IZM",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-2",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E216a7f9105a02280ada9025e7bc634da4c2a804c37b8d286107fe808cf5a9fc5",
-      "company": "abrdn Physical Precious Metals Basket Shares ETF",
-      "ticker": "GLTR",
-      "exDate": "2026-12-21",
-      "ratio": "10-for-1",
-      "type": "forward",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E49bfa6647edd47801e322b91e78ae10d957cc18a57407cd97361457d9c7a9a04",
-      "company": "CDT Equity Inc.",
-      "ticker": "CDT",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-80",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ebe050f4716d2991549f3ca4f275ad80b3c32a68444a3feff95fc19010dd295bf",
-      "company": "Black Titan Corporation",
-      "ticker": "BTTC",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-11",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E89f165bfbbd01be203ae534eddcdef34c8220e179a2aa4c83e1ff5790983987e",
-      "company": "Basel Medical Group Ltd",
-      "ticker": "BMGL",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Efad59b4dfb9b57f09013abe0d36cead1e3540ce99fcc6133e8c59e47ab1dfb97",
-      "company": "Aptevo Therapeutics Inc.",
-      "ticker": "APVO",
-      "exDate": "2026-12-21",
-      "ratio": "1-for-9",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
