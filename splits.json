@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-29T21:00:29.039Z",
-  "totalRecords": 71,
-  "newThisScan": 9,
+  "lastUpdated": "2026-12-30T23:34:53.673Z",
+  "totalRecords": 70,
+  "newThisScan": 5,
   "splits": [
     {
       "id": "E8494e3142f3e11377676dccb819426490e6170485f36326ec3878a07b5b5fd86",
@@ -11,7 +11,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": true,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -22,7 +22,7 @@
       "ratio": "5-for-1",
       "type": "forward",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -33,7 +33,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": true,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -55,7 +55,7 @@
       "ratio": "1-for-5",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -180,6 +180,17 @@
       "source": "polygon"
     },
     {
+      "id": "Ec13b817245a12e5ba7a1a4ef8f18c7af1d2088aeb162a20ad1e7da735e14f648",
+      "company": "China SXT Pharmaceuticals, Inc.",
+      "ticker": "SXTC",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-4",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Efba4aae7e90796302d42eb4186c16897bcfd6365965d52cc4949ce9da314ab2f",
       "company": "Surf Air Mobility Inc.",
       "ticker": "SRFM",
@@ -202,12 +213,56 @@
       "source": "polygon"
     },
     {
+      "id": "E4601a1ebcef2efb823ef62fc6d859f77d1fce7ef3b49d5c081b58f7088fe3ce2",
+      "company": "Polar Power, Inc.",
+      "ticker": "POLA",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-15",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
       "id": "Ee95fbaa5b0d8d29cdfe8f7d5a806efffb41ccdaf855a5cc3376b24e7c23fb17e",
       "company": "Mizrahi Tefahot Bank Ltd.",
       "ticker": "MZTFF",
       "exDate": "2027-01-04",
       "ratio": "5-for-1",
       "type": "forward",
+      "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E717b5fe7a8a446ba8ee023bc97487367192aa5197e72818a1fe1f60c0d2da548",
+      "company": "Huachen AI Parking Management Technology Holding Co., Ltd",
+      "ticker": "HCAI",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-250",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E1157e9c14a035e2a5c2960603a73408e33db9cb2d951f512ae51673ed94f819b",
+      "company": "DocGo Inc.",
+      "ticker": "DCGO",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-10",
+      "type": "reverse",
+      "isETF": false,
+      "isNew": true,
+      "source": "polygon"
+    },
+    {
+      "id": "E4ecf15d59817cdb7b79dd1d08c1fa16d59bbbe041a75ec1a21ade1e78fcc8308",
+      "company": "Zenta Group Company Limited",
+      "ticker": "ZTG",
+      "exDate": "2026-12-31",
+      "ratio": "1-for-12",
+      "type": "reverse",
       "isETF": false,
       "isNew": true,
       "source": "polygon"
@@ -242,7 +297,7 @@
       "ratio": "1-for-20",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -264,7 +319,7 @@
       "ratio": "1-for-6",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -275,7 +330,7 @@
       "ratio": "1-for-40",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -286,7 +341,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -713,72 +768,6 @@
       "ticker": "FLD",
       "exDate": "2026-12-23",
       "ratio": "1-for-25",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E25e02d25ee66ce41afa0fbc434f0149939e4bdb0ab1ffe0a2a98f56139d67506",
-      "company": "Zhibao Technology Inc.",
-      "ticker": "ZBAO",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E99a87d830f4f60a01692b99b7ff27271799d2c95174714da4017a1c4139fff78",
-      "company": "Obrascon Huarte Lain SA",
-      "ticker": "OBSJF",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E2eccb15ed7cf10e4296d6acef583580e5e597c93fc3effc80f2526f18937ea60",
-      "company": "Mustang Energy Corp",
-      "ticker": "MECPF",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-22",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E01a0bb9a07fca424fe0709acd90331f670a6683f70c9ec6240aec6a346699aaf",
-      "company": "Macau Legend Development Ltd",
-      "ticker": "MALDF",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E1d0d4d600e562fce543c90f67c67b133341bc709152c7da6aedcf9df56cfca94",
-      "company": "Integrated Media Technology Limited",
-      "ticker": "IMTE",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-6",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "Ea23f13d22428357c3cd99ad36d7c2fff18da011d8710dd503bbcd0de5742aa72",
-      "company": "Boundless Bio Inc",
-      "ticker": "BOLD",
-      "exDate": "2026-12-22",
-      "ratio": "1-for-30",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
