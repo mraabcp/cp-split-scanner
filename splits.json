@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-30T23:34:53.673Z",
-  "totalRecords": 70,
-  "newThisScan": 5,
+  "lastUpdated": "2026-12-31T20:45:03.870Z",
+  "totalRecords": 68,
+  "newThisScan": 1,
   "splits": [
     {
       "id": "E8494e3142f3e11377676dccb819426490e6170485f36326ec3878a07b5b5fd86",
@@ -187,7 +187,7 @@
       "ratio": "1-for-4",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -220,6 +220,17 @@
       "ratio": "1-for-15",
       "type": "reverse",
       "isETF": false,
+      "isNew": false,
+      "source": "polygon"
+    },
+    {
+      "id": "E83b79039f2aa61b00c0ce86f20eafc2d1ae53ce225004ad857a1c01fb35fb541",
+      "company": "Our Bond, Inc.",
+      "ticker": "OBAI",
+      "exDate": "2027-01-04",
+      "ratio": "1-for-14",
+      "type": "reverse",
+      "isETF": false,
       "isNew": true,
       "source": "polygon"
     },
@@ -242,7 +253,7 @@
       "ratio": "1-for-250",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -253,7 +264,7 @@
       "ratio": "1-for-10",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -264,7 +275,7 @@
       "ratio": "1-for-12",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
@@ -735,39 +746,6 @@
       "ticker": "ADBT",
       "exDate": "2026-12-28",
       "ratio": "1-for-100",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E0bbb6e1393e88b833ed8d2b23d8d93f2b8f708ee3b9d48b6efab3bec7a9ed08a",
-      "company": "22nd Century Group, Inc.",
-      "ticker": "XXII",
-      "exDate": "2026-12-23",
-      "ratio": "1-for-10",
-      "type": "reverse",
-      "isETF": false,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E87f6619634c51d076db3a57a894f4c2fcc7d61212c6636d454c5fbb61d593a23",
-      "company": "Defiance Daily Target 2X Long IREN ETF",
-      "ticker": "IRE",
-      "exDate": "2026-12-23",
-      "ratio": "1-for-30",
-      "type": "reverse",
-      "isETF": true,
-      "isNew": false,
-      "source": "polygon"
-    },
-    {
-      "id": "E9d5773bfaa55cc87d57d12661660cebc0b859bc31e35acc30c3affeadec83a14",
-      "company": "Fold Holdings, Inc.",
-      "ticker": "FLD",
-      "exDate": "2026-12-23",
-      "ratio": "1-for-25",
       "type": "reverse",
       "isETF": false,
       "isNew": false,
