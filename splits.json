@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-31T20:45:03.870Z",
+  "lastUpdated": "2027-01-01T21:06:07.699Z",
   "totalRecords": 68,
-  "newThisScan": 1,
+  "newThisScan": 0,
   "splits": [
     {
       "id": "E8494e3142f3e11377676dccb819426490e6170485f36326ec3878a07b5b5fd86",
@@ -231,7 +231,7 @@
       "ratio": "1-for-14",
       "type": "reverse",
       "isETF": false,
-      "isNew": true,
+      "isNew": false,
       "source": "polygon"
     },
     {
